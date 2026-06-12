@@ -1,0 +1,36 @@
+# === Sensitive ===
+.env
+
+# === Raw data (re-downloadable via build_index.py) ===
+data/pdfs/
+
+# === Vector index (rebuildable via build_index.py) ===
+data/vectordb/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Virtual environments ===
+venv/
+.venv/
+.envrc
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Claude / AI assistants ===
+.deep-copilot/
+.claude/
+
+# === OS ===
+.DS_Store
+Thumbs.db

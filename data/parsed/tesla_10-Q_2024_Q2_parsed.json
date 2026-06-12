@@ -1,0 +1,2838 @@
+{
+  "filename": "tesla_10-Q_2024_Q2.html",
+  "path": "C:\\Users\\lenovo\\Desktop\\agent学习\\tesla-financial-qa\\data\\pdfs\\tesla_10-Q_2024_Q2.html",
+  "sections": [
+    {
+      "heading": "Consolidated Balance Sheets",
+      "text": "Consolidated Balance Sheets\n(in millions, except per share data)\n(unaudited)\nJune 30,\n2024\nDecember 31,\n2023\nAssets\nCurrent assets\nCash and cash equivalents\n$\n14,635\n$\n16,398\nShort-term investments\n16,085\n12,696\nAccounts receivable, net\n3,737\n3,508\nInventory\n14,195\n13,626\nPrepaid expenses and other current assets\n4,325\n3,388\nTotal current assets\n52,977\n49,616\nOperating lease vehicles, net\n5,541\n5,989\nSolar energy systems, net\n5,102\n5,229\nProperty, plant and equipment, net\n32,902\n29,725\nOperating lease right-of-use assets\n4,563\n4,180\nDigital assets, net\n184\n184\nIntangible assets, net\n164\n178\nGoodwill\n249\n253\nDeferred tax assets\n6,692\n6,733\nOther non-current assets\n4,458\n4,531\nTotal assets\n$\n112,832\n$\n106,618\nLiabilities\nCurrent liabilities\nAccounts payable\n$\n13,056\n$\n14,431\nAccrued liabilities and other\n9,616\n9,080\nDeferred revenue\n2,793\n2,864\nCurrent portion of debt and finance leases\n2,264\n2,373\nTotal current liabilities\n27,729\n28,748\nDebt and finance leases, net of current portion\n5,481\n2,857\nDeferred revenue, net of current portion\n3,357\n3,251\nOther long-term liabilities\n9,002\n8,153\nTotal liabilities\n45,569\n43,009\nCommitments and contingencies (Note 10)\nRedeemable noncontrolling interests in subsidiaries\n72\n242\nEquity\nStockholders’ equity\nPreferred stock; $\n0.001\npar value;\n100\nshares authorized;\nno\nshares issued and outstanding\n—\n—\nCommon stock; $\n0.001\npar value;\n6,000\nshares authorized;\n3,194\nand\n3,185\nshares issued and outstanding as of June 30, 2024 and December 31, 2023, respectively\n3\n3\nAdditional paid-in capital\n36,443\n34,892\nAccumulated other comprehensive loss\n(\n467\n)\n(\n143\n)\nRetained earnings\n30,489\n27,882\nTotal stockholders’ equity\n66,468\n62,634\nNoncontrolling interests in subsidiaries\n723\n733\nTotal liabilities and equity\n$\n112,832\n$\n106,618\nThe accompanying notes are an integral part of these consolidated financial statements.\n4\nTable of Contents\nTesla, Inc.",
+      "table_count": 5,
+      "tables": [
+        {
+          "rows": [
+            [
+              "June 30, 2024",
+              "December 31, 2023"
+            ],
+            [
+              "Assets"
+            ],
+            [
+              "Current assets"
+            ],
+            [
+              "Cash and cash equivalents",
+              "$",
+              "14,635",
+              "$",
+              "16,398"
+            ],
+            [
+              "Short-term investments",
+              "16,085",
+              "12,696"
+            ],
+            [
+              "Accounts receivable, net",
+              "3,737",
+              "3,508"
+            ],
+            [
+              "Inventory",
+              "14,195",
+              "13,626"
+            ],
+            [
+              "Prepaid expenses and other current assets",
+              "4,325",
+              "3,388"
+            ],
+            [
+              "Total current assets",
+              "52,977",
+              "49,616"
+            ],
+            [
+              "Operating lease vehicles, net",
+              "5,541",
+              "5,989"
+            ],
+            [
+              "Solar energy systems, net",
+              "5,102",
+              "5,229"
+            ],
+            [
+              "Property, plant and equipment, net",
+              "32,902",
+              "29,725"
+            ],
+            [
+              "Operating lease right-of-use assets",
+              "4,563",
+              "4,180"
+            ],
+            [
+              "Digital assets, net",
+              "184",
+              "184"
+            ],
+            [
+              "Intangible assets, net",
+              "164",
+              "178"
+            ],
+            [
+              "Goodwill",
+              "249",
+              "253"
+            ],
+            [
+              "Deferred tax assets",
+              "6,692",
+              "6,733"
+            ],
+            [
+              "Other non-current assets",
+              "4,458",
+              "4,531"
+            ],
+            [
+              "Total assets",
+              "$",
+              "112,832",
+              "$",
+              "106,618"
+            ],
+            [
+              "Liabilities"
+            ],
+            [
+              "Current liabilities"
+            ],
+            [
+              "Accounts payable",
+              "$",
+              "13,056",
+              "$",
+              "14,431"
+            ],
+            [
+              "Accrued liabilities and other",
+              "9,616",
+              "9,080"
+            ],
+            [
+              "Deferred revenue",
+              "2,793",
+              "2,864"
+            ],
+            [
+              "Current portion of debt and finance leases",
+              "2,264",
+              "2,373"
+            ],
+            [
+              "Total current liabilities",
+              "27,729",
+              "28,748"
+            ],
+            [
+              "Debt and finance leases, net of current portion",
+              "5,481",
+              "2,857"
+            ],
+            [
+              "Deferred revenue, net of current portion",
+              "3,357",
+              "3,251"
+            ],
+            [
+              "Other long-term liabilities",
+              "9,002",
+              "8,153"
+            ],
+            [
+              "Total liabilities",
+              "45,569",
+              "43,009"
+            ],
+            [
+              "Commitments and contingencies (Note 10)"
+            ],
+            [
+              "Redeemable noncontrolling interests in subsidiaries",
+              "72",
+              "242"
+            ],
+            [
+              "Equity"
+            ],
+            [
+              "Stockholders’ equity"
+            ],
+            [
+              "Preferred stock; $ 0.001 par value; 100 shares authorized; no shares issued and outstanding",
+              "—",
+              "—"
+            ],
+            [
+              "Common stock; $ 0.001 par value; 6,000 shares authorized; 3,194 and 3,185 shares issued and outstanding as of June 30, 2024 and December 31, 2023, respectively",
+              "3",
+              "3"
+            ],
+            [
+              "Additional paid-in capital",
+              "36,443",
+              "34,892"
+            ],
+            [
+              "Accumulated other comprehensive loss",
+              "( 467 )",
+              "( 143 )"
+            ],
+            [
+              "Retained earnings",
+              "30,489",
+              "27,882"
+            ],
+            [
+              "Total stockholders’ equity",
+              "66,468",
+              "62,634"
+            ],
+            [
+              "Noncontrolling interests in subsidiaries",
+              "723",
+              "733"
+            ],
+            [
+              "Total liabilities and equity",
+              "$",
+              "112,832",
+              "$",
+              "106,618"
+            ]
+          ],
+          "caption": "(unaudited)",
+          "row_count": 42,
+          "col_count": 5
+        },
+        {
+          "rows": [
+            [
+              "June 30, 2024",
+              "December 31, 2023"
+            ],
+            [
+              "Fair Value",
+              "Level I",
+              "Level II",
+              "Level III",
+              "Fair Value",
+              "Level I",
+              "Level II",
+              "Level III"
+            ],
+            [
+              "Certificates of deposit and time deposits",
+              "$",
+              "8,488",
+              "$",
+              "—",
+              "$",
+              "8,488",
+              "$",
+              "—",
+              "$",
+              "6,996",
+              "$",
+              "—",
+              "$",
+              "6,996",
+              "$",
+              "—"
+            ],
+            [
+              "Commercial paper",
+              "4,311",
+              "—",
+              "4,311",
+              "—",
+              "470",
+              "—",
+              "470",
+              "—"
+            ],
+            [
+              "U.S. government securities",
+              "3,312",
+              "—",
+              "3,312",
+              "—",
+              "5,136",
+              "—",
+              "5,136",
+              "—"
+            ],
+            [
+              "Corporate debt securities",
+              "372",
+              "—",
+              "372",
+              "—",
+              "480",
+              "—",
+              "480",
+              "—"
+            ],
+            [
+              "Money market funds",
+              "10",
+              "10",
+              "—",
+              "—",
+              "109",
+              "109",
+              "—",
+              "—"
+            ],
+            [
+              "Total",
+              "$",
+              "16,493",
+              "$",
+              "10",
+              "$",
+              "16,483",
+              "$",
+              "—",
+              "$",
+              "13,191",
+              "$",
+              "109",
+              "$",
+              "13,082",
+              "$",
+              "—"
+            ]
+          ],
+          "caption": "",
+          "row_count": 8,
+          "col_count": 17
+        },
+        {
+          "rows": [
+            [
+              "June 30, 2024",
+              "December 31, 2023"
+            ],
+            [
+              "Carrying Value",
+              "Fair Value",
+              "Carrying Value",
+              "Fair Value"
+            ],
+            [
+              "2024 Notes",
+              "$",
+              "—",
+              "$",
+              "—",
+              "$",
+              "37",
+              "$",
+              "443"
+            ],
+            [
+              "Digital assets, net",
+              "$",
+              "184",
+              "$",
+              "722",
+              "$",
+              "184",
+              "$",
+              "487"
+            ]
+          ],
+          "caption": "",
+          "row_count": 4,
+          "col_count": 9
+        },
+        {
+          "rows": [
+            [
+              "June 30, 2024",
+              "December 31, 2023"
+            ],
+            [
+              "Accrued purchases (1)",
+              "$",
+              "2,428",
+              "$",
+              "2,721"
+            ],
+            [
+              "Accrued warranty reserve, current portion",
+              "1,713",
+              "1,546"
+            ],
+            [
+              "Payroll and related costs",
+              "1,487",
+              "1,325"
+            ],
+            [
+              "Taxes payable (2)",
+              "1,100",
+              "1,204"
+            ],
+            [
+              "Customer deposits",
+              "949",
+              "876"
+            ],
+            [
+              "Operating lease liabilities, current portion",
+              "748",
+              "672"
+            ],
+            [
+              "Sales return reserve, current portion",
+              "169",
+              "219"
+            ],
+            [
+              "Other current liabilities",
+              "1,022",
+              "517"
+            ],
+            [
+              "Total",
+              "$",
+              "9,616",
+              "$",
+              "9,080"
+            ]
+          ],
+          "caption": "",
+          "row_count": 10,
+          "col_count": 5
+        },
+        {
+          "rows": [
+            [
+              "June 30, 2024",
+              "December 31, 2023"
+            ],
+            [
+              "Operating lease liabilities",
+              "$",
+              "4,022",
+              "$",
+              "3,671"
+            ],
+            [
+              "Accrued warranty reserve",
+              "4,082",
+              "3,606"
+            ],
+            [
+              "Other non-current liabilities",
+              "898",
+              "876"
+            ],
+            [
+              "Total other long-term liabilities",
+              "$",
+              "9,002",
+              "$",
+              "8,153"
+            ]
+          ],
+          "caption": "",
+          "row_count": 5,
+          "col_count": 5
+        }
+      ]
+    },
+    {
+      "heading": "Consolidated Statements of Operations",
+      "text": "Consolidated Statements of Operations\n(in millions, except per share data)\n(unaudited)\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nRevenues\nAutomotive sales\n$\n18,530\n$\n20,419\n$\n34,990\n$\n39,297\nAutomotive regulatory credits\n890\n282\n1,332\n803\nAutomotive leasing\n458\n567\n934\n1,131\nTotal automotive revenues\n19,878\n21,268\n37,256\n41,231\nEnergy generation and storage\n3,014\n1,509\n4,649\n3,038\nServices and other\n2,608\n2,150\n4,896\n3,987\nTotal revenues\n25,500\n24,927\n46,801\n48,256\nCost of revenues\nAutomotive sales\n15,962\n16,841\n29,859\n32,263\nAutomotive leasing\n245\n338\n514\n671\nTotal automotive cost of revenues\n16,207\n17,179\n30,373\n32,934\nEnergy generation and storage\n2,274\n1,231\n3,506\n2,592\nServices and other\n2,441\n1,984\n4,648\n3,686\nTotal cost of revenues\n20,922\n20,394\n38,527\n39,212\nGross profit\n4,578\n4,533\n8,274\n9,044\nOperating expenses\nResearch and development\n1,074\n943\n2,225\n1,714\nSelling, general and administrative\n1,277\n1,191\n2,651\n2,267\nRestructuring and other\n622\n—\n622\n—\nTotal operating expenses\n2,973\n2,134\n5,498\n3,981\nIncome from operations\n1,605\n2,399\n2,776\n5,063\nInterest income\n348\n238\n698\n451\nInterest expense\n(\n86\n)\n(\n28\n)\n(\n162\n)\n(\n57\n)\nOther income, net\n20\n328\n128\n280\nIncome before income taxes\n1,887\n2,937\n3,440\n5,737\nProvision for income taxes\n393\n323\n802\n584\nNet income\n1,494\n2,614\n2,638\n5,153\nNet income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries\n16\n(\n89\n)\n31\n(\n63\n)\nNet income attributable to common stockholders\n$\n1,478\n$\n2,703\n$\n2,607\n$\n5,216\nNet income per share of common stock attributable to common stockholders\nBasic\n$\n0.46\n$\n0.85\n$\n0.83\n$\n1.65\nDiluted\n$\n0.42\n$\n0.78\n$\n0.76\n$\n1.50\nWeighted average shares used in computing net income per share of common stock\nBasic\n3,191\n3,171\n3,189\n3,168\nDiluted\n3,481\n3,478\n3,483\n3,473\nThe accompanying notes are an integral part of these consolidated financial statements.\n5\nTable of Contents\nTesla, Inc.",
+      "table_count": 14,
+      "tables": [
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Six Months Ended June 30,"
+            ],
+            [
+              "2024",
+              "2023",
+              "2024",
+              "2023"
+            ],
+            [
+              "Revenues"
+            ],
+            [
+              "Automotive sales",
+              "$",
+              "18,530",
+              "$",
+              "20,419",
+              "$",
+              "34,990",
+              "$",
+              "39,297"
+            ],
+            [
+              "Automotive regulatory credits",
+              "890",
+              "282",
+              "1,332",
+              "803"
+            ],
+            [
+              "Automotive leasing",
+              "458",
+              "567",
+              "934",
+              "1,131"
+            ],
+            [
+              "Total automotive revenues",
+              "19,878",
+              "21,268",
+              "37,256",
+              "41,231"
+            ],
+            [
+              "Energy generation and storage",
+              "3,014",
+              "1,509",
+              "4,649",
+              "3,038"
+            ],
+            [
+              "Services and other",
+              "2,608",
+              "2,150",
+              "4,896",
+              "3,987"
+            ],
+            [
+              "Total revenues",
+              "25,500",
+              "24,927",
+              "46,801",
+              "48,256"
+            ],
+            [
+              "Cost of revenues"
+            ],
+            [
+              "Automotive sales",
+              "15,962",
+              "16,841",
+              "29,859",
+              "32,263"
+            ],
+            [
+              "Automotive leasing",
+              "245",
+              "338",
+              "514",
+              "671"
+            ],
+            [
+              "Total automotive cost of revenues",
+              "16,207",
+              "17,179",
+              "30,373",
+              "32,934"
+            ],
+            [
+              "Energy generation and storage",
+              "2,274",
+              "1,231",
+              "3,506",
+              "2,592"
+            ],
+            [
+              "Services and other",
+              "2,441",
+              "1,984",
+              "4,648",
+              "3,686"
+            ],
+            [
+              "Total cost of revenues",
+              "20,922",
+              "20,394",
+              "38,527",
+              "39,212"
+            ],
+            [
+              "Gross profit",
+              "4,578",
+              "4,533",
+              "8,274",
+              "9,044"
+            ],
+            [
+              "Operating expenses"
+            ],
+            [
+              "Research and development",
+              "1,074",
+              "943",
+              "2,225",
+              "1,714"
+            ],
+            [
+              "Selling, general and administrative",
+              "1,277",
+              "1,191",
+              "2,651",
+              "2,267"
+            ],
+            [
+              "Restructuring and other",
+              "622",
+              "—",
+              "622",
+              "—"
+            ],
+            [
+              "Total operating expenses",
+              "2,973",
+              "2,134",
+              "5,498",
+              "3,981"
+            ],
+            [
+              "Income from operations",
+              "1,605",
+              "2,399",
+              "2,776",
+              "5,063"
+            ],
+            [
+              "Interest income",
+              "348",
+              "238",
+              "698",
+              "451"
+            ],
+            [
+              "Interest expense",
+              "( 86 )",
+              "( 28 )",
+              "( 162 )",
+              "( 57 )"
+            ],
+            [
+              "Other income, net",
+              "20",
+              "328",
+              "128",
+              "280"
+            ],
+            [
+              "Income before income taxes",
+              "1,887",
+              "2,937",
+              "3,440",
+              "5,737"
+            ],
+            [
+              "Provision for income taxes",
+              "393",
+              "323",
+              "802",
+              "584"
+            ],
+            [
+              "Net income",
+              "1,494",
+              "2,614",
+              "2,638",
+              "5,153"
+            ],
+            [
+              "Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries",
+              "16",
+              "( 89 )",
+              "31",
+              "( 63 )"
+            ],
+            [
+              "Net income attributable to common stockholders",
+              "$",
+              "1,478",
+              "$",
+              "2,703",
+              "$",
+              "2,607",
+              "$",
+              "5,216"
+            ],
+            [
+              "Net income per share of common stock attributable to common stockholders"
+            ],
+            [
+              "Basic",
+              "$",
+              "0.46",
+              "$",
+              "0.85",
+              "$",
+              "0.83",
+              "$",
+              "1.65"
+            ],
+            [
+              "Diluted",
+              "$",
+              "0.42",
+              "$",
+              "0.78",
+              "$",
+              "0.76",
+              "$",
+              "1.50"
+            ],
+            [
+              "Weighted average shares used in computing net income per share of common stock"
+            ],
+            [
+              "Basic",
+              "3,191",
+              "3,171",
+              "3,189",
+              "3,168"
+            ],
+            [
+              "Diluted",
+              "3,481",
+              "3,478",
+              "3,483",
+              "3,473"
+            ]
+          ],
+          "caption": "(unaudited)",
+          "row_count": 38,
+          "col_count": 9
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Six Months Ended June 30,"
+            ],
+            [
+              "2024",
+              "2023",
+              "2024",
+              "2023"
+            ],
+            [
+              "Net income",
+              "$",
+              "1,494",
+              "$",
+              "2,614",
+              "$",
+              "2,638",
+              "$",
+              "5,153"
+            ],
+            [
+              "Other comprehensive (loss) income:"
+            ],
+            [
+              "Foreign currency translation adjustment",
+              "( 72 )",
+              "( 184 )",
+              "( 324 )",
+              "( 54 )"
+            ],
+            [
+              "Unrealized net gain (loss) on investments, net of tax",
+              "4",
+              "( 5 )",
+              "—",
+              "1"
+            ],
+            [
+              "Net loss realized and included in net income",
+              "—",
+              "4",
+              "—",
+              "4"
+            ],
+            [
+              "Comprehensive income",
+              "1,426",
+              "2,429",
+              "2,314",
+              "5,104"
+            ],
+            [
+              "Less: Comprehensive income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries",
+              "16",
+              "( 89 )",
+              "31",
+              "( 63 )"
+            ],
+            [
+              "Comprehensive income attributable to common stockholders",
+              "$",
+              "1,410",
+              "$",
+              "2,518",
+              "$",
+              "2,283",
+              "$",
+              "5,167"
+            ]
+          ],
+          "caption": "(unaudited)",
+          "row_count": 10,
+          "col_count": 9
+        },
+        {
+          "rows": [
+            [
+              "Six Months Ended June 30,"
+            ],
+            [
+              "2024",
+              "2023"
+            ],
+            [
+              "Cash Flows from Operating Activities"
+            ],
+            [
+              "Net income",
+              "$",
+              "2,638",
+              "$",
+              "5,153"
+            ],
+            [
+              "Adjustments to reconcile net income to net cash provided by operating activities:"
+            ],
+            [
+              "Depreciation, amortization and impairment",
+              "2,524",
+              "2,200"
+            ],
+            [
+              "Stock-based compensation",
+              "963",
+              "863"
+            ],
+            [
+              "Inventory and purchase commitments write-downs",
+              "146",
+              "217"
+            ],
+            [
+              "Foreign currency transaction net unrealized gain",
+              "( 90 )",
+              "( 283 )"
+            ],
+            [
+              "Deferred income taxes",
+              "133",
+              "( 203 )"
+            ],
+            [
+              "Non-cash interest and other operating activities",
+              "63",
+              "59"
+            ],
+            [
+              "Changes in operating assets and liabilities:"
+            ],
+            [
+              "Accounts receivable",
+              "( 285 )",
+              "( 504 )"
+            ],
+            [
+              "Inventory",
+              "( 914 )",
+              "( 2,116 )"
+            ],
+            [
+              "Operating lease vehicles",
+              "( 49 )",
+              "( 1,387 )"
+            ],
+            [
+              "Prepaid expenses and other assets",
+              "( 1,630 )",
+              "( 1,631 )"
+            ],
+            [
+              "Accounts payable, accrued and other liabilities",
+              "249",
+              "2,549"
+            ],
+            [
+              "Deferred revenue",
+              "106",
+              "661"
+            ],
+            [
+              "Net cash provided by operating activities",
+              "3,854",
+              "5,578"
+            ],
+            [
+              "Cash Flows from Investing Activities"
+            ],
+            [
+              "Purchases of property and equipment excluding finance leases, net of sales",
+              "( 5,043 )",
+              "( 4,132 )"
+            ],
+            [
+              "Purchases of solar energy systems, net of sales",
+              "( 6 )",
+              "( 1 )"
+            ],
+            [
+              "Purchases of investments",
+              "( 14,765 )",
+              "( 7,090 )"
+            ],
+            [
+              "Proceeds from maturities of investments",
+              "11,305",
+              "5,143"
+            ],
+            [
+              "Proceeds from sales of investments",
+              "200",
+              "138"
+            ],
+            [
+              "Business combinations, net of cash acquired",
+              "—",
+              "( 76 )"
+            ],
+            [
+              "Net cash used in investing activities",
+              "( 8,309 )",
+              "( 6,018 )"
+            ],
+            [
+              "Cash Flows from Financing Activities"
+            ],
+            [
+              "Proceeds from issuances of debt",
+              "3,895",
+              "—"
+            ],
+            [
+              "Repayments of debt",
+              "( 1,222 )",
+              "( 543 )"
+            ],
+            [
+              "Proceeds from exercises of stock options and other stock issuances",
+              "448",
+              "294"
+            ],
+            [
+              "Principal payments on finance leases",
+              "( 206 )",
+              "( 222 )"
+            ],
+            [
+              "Debt issuance costs",
+              "( 5 )",
+              "( 13 )"
+            ],
+            [
+              "Distributions paid to noncontrolling interests in subsidiaries",
+              "( 50 )",
+              "( 67 )"
+            ],
+            [
+              "Payments for buy-outs of noncontrolling interests in subsidiaries",
+              "( 124 )",
+              "( 10 )"
+            ],
+            [
+              "Net cash provided by (used in) financing activities",
+              "2,736",
+              "( 561 )"
+            ],
+            [
+              "Effect of exchange rate changes on cash and cash equivalents and restricted cash",
+              "( 116 )",
+              "( 44 )"
+            ],
+            [
+              "Net decrease in cash and cash equivalents and restricted cash",
+              "( 1,835 )",
+              "( 1,045 )"
+            ],
+            [
+              "Cash and cash equivalents and restricted cash, beginning of period",
+              "17,189",
+              "16,924"
+            ],
+            [
+              "Cash and cash equivalents and restricted cash, end of period",
+              "$",
+              "15,354",
+              "$",
+              "15,879"
+            ],
+            [
+              "Supplemental Non-Cash Investing and Financing Activities"
+            ],
+            [
+              "Acquisitions of property and equipment included in liabilities",
+              "$",
+              "2,099",
+              "$",
+              "1,831"
+            ],
+            [
+              "Leased assets obtained in exchange for finance lease liabilities",
+              "$",
+              "28",
+              "$",
+              "4"
+            ],
+            [
+              "Leased assets obtained in exchange for operating lease liabilities",
+              "$",
+              "797",
+              "$",
+              "1,083"
+            ]
+          ],
+          "caption": "(unaudited)",
+          "row_count": 44,
+          "col_count": 5
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Six Months Ended June 30,"
+            ],
+            [
+              "2024",
+              "2023",
+              "2024",
+              "2023"
+            ],
+            [
+              "Weighted average shares used in computing net income per share of common stock, basic",
+              "3,191",
+              "3,171",
+              "3,189",
+              "3,168"
+            ],
+            [
+              "Add:"
+            ],
+            [
+              "Stock-based awards",
+              "278",
+              "294",
+              "282",
+              "292"
+            ],
+            [
+              "Convertible senior notes",
+              "1",
+              "2",
+              "1",
+              "2"
+            ],
+            [
+              "Warrants",
+              "11",
+              "11",
+              "11",
+              "11"
+            ],
+            [
+              "Weighted average shares used in computing net income per share of common stock, diluted",
+              "3,481",
+              "3,478",
+              "3,483",
+              "3,473"
+            ]
+          ],
+          "caption": "The following table presents the reconciliation of basic to diluted weighted average shares used in computing net income per share of common stock attributable to common stockholders (in millions):",
+          "row_count": 8,
+          "col_count": 5
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Six Months Ended June 30,"
+            ],
+            [
+              "2024",
+              "2023",
+              "2024",
+              "2023"
+            ],
+            [
+              "Automotive segment"
+            ],
+            [
+              "Revenues",
+              "$",
+              "22,486",
+              "$",
+              "23,418",
+              "$",
+              "42,152",
+              "$",
+              "45,218"
+            ],
+            [
+              "Gross profit",
+              "$",
+              "3,838",
+              "$",
+              "4,255",
+              "$",
+              "7,131",
+              "$",
+              "8,598"
+            ],
+            [
+              "Energy generation and storage segment"
+            ],
+            [
+              "Revenues",
+              "$",
+              "3,014",
+              "$",
+              "1,509",
+              "$",
+              "4,649",
+              "$",
+              "3,038"
+            ],
+            [
+              "Gross profit",
+              "$",
+              "740",
+              "$",
+              "278",
+              "$",
+              "1,143",
+              "$",
+              "446"
+            ]
+          ],
+          "caption": "",
+          "row_count": 8,
+          "col_count": 9
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Automotive sales",
+              "$",
+              "18,530",
+              "$",
+              "20,419",
+              "$",
+              "(1,889)",
+              "(9)",
+              "%",
+              "$",
+              "34,990",
+              "$",
+              "39,297",
+              "$",
+              "(4,307)",
+              "(11)",
+              "%"
+            ],
+            [
+              "Automotive regulatory credits",
+              "890",
+              "282",
+              "608",
+              "216",
+              "%",
+              "1,332",
+              "803",
+              "529",
+              "66",
+              "%"
+            ],
+            [
+              "Automotive leasing",
+              "458",
+              "567",
+              "(109)",
+              "(19)",
+              "%",
+              "934",
+              "1,131",
+              "(197)",
+              "(17)",
+              "%"
+            ],
+            [
+              "Total automotive revenues",
+              "19,878",
+              "21,268",
+              "(1,390)",
+              "(7)",
+              "%",
+              "37,256",
+              "41,231",
+              "(3,975)",
+              "(10)",
+              "%"
+            ],
+            [
+              "Services and other",
+              "2,608",
+              "2,150",
+              "458",
+              "21",
+              "%",
+              "4,896",
+              "3,987",
+              "909",
+              "23",
+              "%"
+            ],
+            [
+              "Total automotive & services and other segment revenue",
+              "22,486",
+              "23,418",
+              "(932)",
+              "(4)",
+              "%",
+              "42,152",
+              "45,218",
+              "(3,066)",
+              "(7)",
+              "%"
+            ],
+            [
+              "Energy generation and storage segment revenue",
+              "3,014",
+              "1,509",
+              "1,505",
+              "100",
+              "%",
+              "4,649",
+              "3,038",
+              "1,611",
+              "53",
+              "%"
+            ],
+            [
+              "Total revenues",
+              "$",
+              "25,500",
+              "$",
+              "24,927",
+              "$",
+              "573",
+              "2",
+              "%",
+              "$",
+              "46,801",
+              "$",
+              "48,256",
+              "$",
+              "(1,455)",
+              "(3)",
+              "%"
+            ]
+          ],
+          "caption": "Revenues",
+          "row_count": 10,
+          "col_count": 17
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Cost of revenues"
+            ],
+            [
+              "Automotive sales",
+              "$",
+              "15,962",
+              "$",
+              "16,841",
+              "$",
+              "(879)",
+              "(5)",
+              "%",
+              "$",
+              "29,859",
+              "$",
+              "32,263",
+              "$",
+              "(2,404)",
+              "(7)",
+              "%"
+            ],
+            [
+              "Automotive leasing",
+              "245",
+              "338",
+              "(93)",
+              "(28)",
+              "%",
+              "514",
+              "671",
+              "(157)",
+              "(23)",
+              "%"
+            ],
+            [
+              "Total automotive cost of revenues",
+              "16,207",
+              "17,179",
+              "(972)",
+              "(6)",
+              "%",
+              "30,373",
+              "32,934",
+              "(2,561)",
+              "(8)",
+              "%"
+            ],
+            [
+              "Services and other",
+              "2,441",
+              "1,984",
+              "457",
+              "23",
+              "%",
+              "4,648",
+              "3,686",
+              "962",
+              "26",
+              "%"
+            ],
+            [
+              "Total automotive & services and other segment cost of revenues",
+              "18,648",
+              "19,163",
+              "(515)",
+              "(3)",
+              "%",
+              "35,021",
+              "36,620",
+              "(1,599)",
+              "(4)",
+              "%"
+            ],
+            [
+              "Energy generation and storage segment",
+              "2,274",
+              "1,231",
+              "1,043",
+              "85",
+              "%",
+              "3,506",
+              "2,592",
+              "914",
+              "35",
+              "%"
+            ],
+            [
+              "Total cost of revenues",
+              "$",
+              "20,922",
+              "$",
+              "20,394",
+              "$",
+              "528",
+              "3",
+              "%",
+              "$",
+              "38,527",
+              "$",
+              "39,212",
+              "$",
+              "(685)",
+              "(2)",
+              "%"
+            ],
+            [
+              "Gross profit total automotive",
+              "$",
+              "3,671",
+              "$",
+              "4,089",
+              "$",
+              "6,883",
+              "$",
+              "8,297"
+            ],
+            [
+              "Gross margin total automotive",
+              "18.5",
+              "%",
+              "19.2",
+              "%",
+              "18.5",
+              "%",
+              "20.1",
+              "%"
+            ],
+            [
+              "Gross profit total automotive & services and other segment",
+              "$",
+              "3,838",
+              "$",
+              "4,255",
+              "$",
+              "7,131",
+              "$",
+              "8,598"
+            ],
+            [
+              "Gross margin total automotive & services and other segment",
+              "17.1",
+              "%",
+              "18.2",
+              "%",
+              "16.9",
+              "%",
+              "19.0",
+              "%"
+            ],
+            [
+              "Gross profit energy generation and storage segment",
+              "$",
+              "740",
+              "$",
+              "278",
+              "$",
+              "1,143",
+              "$",
+              "446"
+            ],
+            [
+              "Gross margin energy generation and storage segment",
+              "24.6",
+              "%",
+              "18.4",
+              "%",
+              "24.6",
+              "%",
+              "14.7",
+              "%"
+            ],
+            [
+              "Total gross profit",
+              "$",
+              "4,578",
+              "$",
+              "4,533",
+              "$",
+              "8,274",
+              "$",
+              "9,044"
+            ],
+            [
+              "Total gross margin",
+              "18.0",
+              "%",
+              "18.2",
+              "%",
+              "17.7",
+              "%",
+              "18.7",
+              "%"
+            ]
+          ],
+          "caption": "Cost of Revenues and Gross Margin",
+          "row_count": 18,
+          "col_count": 17
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Research and development",
+              "$",
+              "1,074",
+              "$",
+              "943",
+              "$",
+              "131",
+              "14",
+              "%",
+              "$",
+              "2,225",
+              "$",
+              "1,714",
+              "$",
+              "511",
+              "30",
+              "%"
+            ],
+            [
+              "As a percentage of revenues",
+              "4",
+              "%",
+              "4",
+              "%",
+              "5",
+              "%",
+              "4",
+              "%"
+            ]
+          ],
+          "caption": "Research and Development Expense",
+          "row_count": 4,
+          "col_count": 17
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Selling, general and administrative",
+              "$",
+              "1,277",
+              "$",
+              "1,191",
+              "$",
+              "86",
+              "7",
+              "%",
+              "$",
+              "2,651",
+              "$",
+              "2,267",
+              "$",
+              "384",
+              "17",
+              "%"
+            ],
+            [
+              "As a percentage of revenues",
+              "5",
+              "%",
+              "5",
+              "%",
+              "6",
+              "%",
+              "5",
+              "%"
+            ]
+          ],
+          "caption": "Selling, General and Administrative Expense",
+          "row_count": 4,
+          "col_count": 17
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Restructuring and other",
+              "$",
+              "622",
+              "$",
+              "—",
+              "$",
+              "622",
+              "Not meaningful",
+              "$",
+              "622",
+              "$",
+              "—",
+              "$",
+              "622",
+              "Not meaningful"
+            ]
+          ],
+          "caption": "Restructuring and Other",
+          "row_count": 3,
+          "col_count": 15
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Interest income",
+              "$",
+              "348",
+              "$",
+              "238",
+              "$",
+              "110",
+              "46",
+              "%",
+              "$",
+              "698",
+              "$",
+              "451",
+              "$",
+              "247",
+              "55",
+              "%"
+            ]
+          ],
+          "caption": "Interest Income",
+          "row_count": 3,
+          "col_count": 17
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Other income, net",
+              "$",
+              "20",
+              "$",
+              "328",
+              "$",
+              "(308)",
+              "(94)",
+              "%",
+              "$",
+              "128",
+              "$",
+              "280",
+              "$",
+              "(152)",
+              "(54)%"
+            ]
+          ],
+          "caption": "Other Income, Net",
+          "row_count": 3,
+          "col_count": 16
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30,",
+              "Change",
+              "Six Months Ended June 30,",
+              "Change"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023",
+              "$",
+              "%",
+              "2024",
+              "2023",
+              "$",
+              "%"
+            ],
+            [
+              "Provision for income taxes",
+              "$",
+              "393",
+              "$",
+              "323",
+              "$",
+              "70",
+              "22%",
+              "$",
+              "802",
+              "$",
+              "584",
+              "$",
+              "218",
+              "37%"
+            ],
+            [
+              "Effective tax rate",
+              "21",
+              "%",
+              "11",
+              "%",
+              "23",
+              "%",
+              "10",
+              "%"
+            ]
+          ],
+          "caption": "Provision for Income Taxes",
+          "row_count": 4,
+          "col_count": 15
+        },
+        {
+          "rows": [
+            [
+              "Six Months Ended June 30,"
+            ],
+            [
+              "(Dollars in millions)",
+              "2024",
+              "2023"
+            ],
+            [
+              "Net cash provided by operating activities",
+              "$",
+              "3,854",
+              "$",
+              "5,578"
+            ],
+            [
+              "Net cash used in investing activities",
+              "$",
+              "(8,309)",
+              "$",
+              "(6,018)"
+            ],
+            [
+              "Net cash provided by (used in) financing activities",
+              "$",
+              "2,736",
+              "$",
+              "(561)"
+            ]
+          ],
+          "caption": "Summary of Cash Flows",
+          "row_count": 5,
+          "col_count": 5
+        }
+      ]
+    },
+    {
+      "heading": "Consolidated Statements of Comprehensive",
+      "text": "Consolidated Statements of Comprehensive Income\n(in millions)\n(unaudited)\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nNet income\n$\n1,494\n$\n2,614\n$\n2,638\n$\n5,153\nOther comprehensive (loss) income:\nForeign currency translation adjustment\n(\n72\n)\n(\n184\n)\n(\n324\n)\n(\n54\n)\nUnrealized net gain (loss) on investments, net of tax\n4\n(\n5\n)\n—\n1\nNet loss realized and included in net income\n—\n4\n—\n4\nComprehensive income\n1,426\n2,429\n2,314\n5,104\nLess: Comprehensive income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries\n16\n(\n89\n)\n31\n(\n63\n)\nComprehensive income attributable to common stockholders\n$\n1,410\n$\n2,518\n$\n2,283\n$\n5,167\nThe accompanying notes are an integral part of these consolidated financial statements.\n6\nTable of Contents\nTesla, Inc.\nConsolidated Statements of Redeemable Noncontrolling Interests and Equity\n(in millions)\n(unaudited)\nThree Months Ended June 30, 2024\nRedeemable\nNoncontrolling\nInterests\nCommon Stock\nAdditional\nPaid-In\nCapital\nAccumulated\nOther\nComprehensive\nLoss\nRetained\nEarnings\nTotal\nStockholders’\nEquity\nNoncontrolling\nInterests in\nSubsidiaries\nTotal\nEquity\nShares\nAmount\nBalance as of March 31, 2024\n$\n73\n3,189\n$\n3\n$\n35,763\n$\n(\n399\n)\n$\n29,011\n$\n64,378\n$\n729\n$\n65,107\nIssuance of common stock for equity incentive awards\n—\n5\n—\n196\n—\n—\n196\n—\n196\nStock-based compensation\n—\n—\n—\n484\n—\n—\n484\n—\n484\nDistributions to noncontrolling interests\n(\n2\n)\n—\n—\n—\n—\n—\n—\n(\n21\n)\n(\n21\n)\nNet income\n1\n—\n—\n—\n—\n1,478\n1,478\n15\n1,493\nOther comprehensive loss\n—\n—\n—\n—\n(\n68\n)\n—\n(\n68\n)\n—\n(\n68\n)\nBalance as of June 30, 2024\n$\n72\n3,194\n$\n3\n$\n36,443\n$\n(\n467\n)\n$\n30,489\n$\n66,468\n$\n723\n$\n67,191\nSix Months Ended June 30, 2024\nRedeemable\nNoncontrolling\nInterests\nCommon Stock\nAdditional\nPaid-In\nCapital\nAccumulated\nOther\nComprehensive\nLoss\nRetained\nEarnings\nTotal\nStockholders’\nEquity\nNoncontrolling\nInterests in\nSubsidiaries\nTotal\nEquity\nShares\nAmount\nBalance as of December 31, 2023\n$\n242\n3,185\n$\n3\n$\n34,892\n$\n(\n143\n)\n$\n27,882\n$\n62,634\n$\n733\n$\n63,367\nIssuance of common stock for equity incentive awards\n—\n9\n—\n447\n—\n—\n447\n—\n447\nStock-based compensation\n—\n—\n—\n1,062\n—\n—\n1,062\n—\n1,062\nDistributions to noncontrolling interests\n(\n8\n)\n—\n—\n—\n—\n—\n—\n(\n37\n)\n(\n37\n)\nBuy-outs of noncontrolling interests\n(\n166\n)\n—\n—\n42\n—\n—\n42\n—\n42\nNet income\n4\n—\n—\n—\n—\n2,607\n2,607\n27\n2,634\nOther comprehensive loss\n—\n—\n—\n—\n(\n324\n)\n—\n(\n324\n)\n—\n(\n324\n)\nBalance as of June 30, 2024\n$\n72\n3,194\n$\n3\n$\n36,443\n$\n(\n467\n)\n$\n30,489\n$\n66,468\n$\n723\n$\n67,191\n7\nTable of Contents\nThree Months Ended June 30, 2023\nRedeemable\nNoncontrolling\nInterests\nCommon Stock\nAdditional\nPaid-In\nCapital\nAccumulated\nOther\nComprehensive\nLoss\nRetained\nEarnings\nTotal\nStockholders’\nEquity\nNoncontrolling\nInterests in\nSubsidiaries\nTotal\nEquity\nShares\nAmount\nBalance as of March 31, 2023\n$\n407\n3,169\n$\n3\n$\n32,878\n$\n(\n225\n)\n$\n15,398\n$\n48,054\n$\n774\n$\n48,828\nIssuance of common stock for equity incentive awards\n—\n5\n—\n63\n—\n—\n63\n—\n63\nStock-based compensation\n—\n—\n—\n495\n—\n—\n495\n—\n495\nDistributions to noncontrolling interests\n(\n9\n)\n—\n—\n—\n—\n—\n—\n(\n28\n)\n(\n28\n)\nBuy-outs of noncontrolling interests\n(\n3\n)\n—\n—\n—\n—\n—\n—\n—\n—\nNet income\n(\n107\n)\n—\n—\n—\n—\n2,703\n2,703\n18\n2,721\nOther comprehensive income\n—\n—\n—\n—\n(\n185\n)\n—\n(\n185\n)\n—\n(\n185\n)\nBalance as of June 30, 2023\n$\n288\n3,174\n$\n3\n$\n33,436\n$\n(\n410\n)\n$\n18,101\n$\n51,130\n$\n764\n$\n51,894\nSix Months Ended June 30, 2023\nRedeemable\nNoncontrolling\nInterests\nCommon Stock\nAdditional\nPaid-In\nCapital\nAccumulated\nOther\nComprehensive\nLoss\nRetained\nEarnings\nTotal\nStockholders’\nEquity\nNoncontrolling\nInterests in\nSubsidiaries\nTotal\nEquity\nShares\nAmount\nBalance as of December 31, 2022\n$\n409\n3,164\n$\n3\n$\n32,177\n$\n(\n361\n)\n$\n12,885\n$\n44,704\n$\n785\n$\n45,489\nIssuance of common stock for equity incentive awards\n—\n10\n—\n294\n—\n—\n294\n—\n294\nStock-based compensation\n—\n—\n—\n960\n—\n—\n960\n—\n960\nDistributions to noncontrolling interests\n(\n14\n)\n—\n—\n—\n—\n—\n—\n(\n50\n)\n(\n50\n)\nBuy-outs of noncontrolling interests\n(\n3\n)\n—\n—\n5\n—\n—\n5\n(\n12\n)\n(\n7\n)\nNet income\n(\n104\n)\n—\n—\n—\n—\n5,216\n5,216\n41\n5,257\nOther comprehensive income\n—\n—\n—\n—\n(\n49\n)\n—\n(\n49\n)\n—\n(\n49\n)\nBalance as of June 30, 2023\n$\n288\n3,174\n$\n3\n$\n33,436\n$\n(\n410\n)\n$\n18,101\n$\n51,130\n$\n764\n$\n51,894\nThe accompanying notes are an integral part of these consolidated financial statements.\n8\nTable of Contents\nTesla, Inc.",
+      "table_count": 4,
+      "tables": [
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30, 2024",
+              "Redeemable Noncontrolling Interests",
+              "Common Stock",
+              "Additional Paid-In Capital",
+              "Accumulated Other Comprehensive Loss",
+              "Retained Earnings",
+              "Total Stockholders’ Equity",
+              "Noncontrolling Interests in Subsidiaries",
+              "Total Equity"
+            ],
+            [
+              "Shares",
+              "Amount"
+            ],
+            [
+              "Balance as of March 31, 2024",
+              "$",
+              "73",
+              "3,189",
+              "$",
+              "3",
+              "$",
+              "35,763",
+              "$",
+              "( 399 )",
+              "$",
+              "29,011",
+              "$",
+              "64,378",
+              "$",
+              "729",
+              "$",
+              "65,107"
+            ],
+            [
+              "Issuance of common stock for equity incentive awards",
+              "—",
+              "5",
+              "—",
+              "196",
+              "—",
+              "—",
+              "196",
+              "—",
+              "196"
+            ],
+            [
+              "Stock-based compensation",
+              "—",
+              "—",
+              "—",
+              "484",
+              "—",
+              "—",
+              "484",
+              "—",
+              "484"
+            ],
+            [
+              "Distributions to noncontrolling interests",
+              "( 2 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 21 )",
+              "( 21 )"
+            ],
+            [
+              "Net income",
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "1,478",
+              "1,478",
+              "15",
+              "1,493"
+            ],
+            [
+              "Other comprehensive loss",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 68 )",
+              "—",
+              "( 68 )",
+              "—",
+              "( 68 )"
+            ],
+            [
+              "Balance as of June 30, 2024",
+              "$",
+              "72",
+              "3,194",
+              "$",
+              "3",
+              "$",
+              "36,443",
+              "$",
+              "( 467 )",
+              "$",
+              "30,489",
+              "$",
+              "66,468",
+              "$",
+              "723",
+              "$",
+              "67,191"
+            ]
+          ],
+          "caption": "(unaudited)",
+          "row_count": 9,
+          "col_count": 18
+        },
+        {
+          "rows": [
+            [
+              "Six Months Ended June 30, 2024",
+              "Redeemable Noncontrolling Interests",
+              "Common Stock",
+              "Additional Paid-In Capital",
+              "Accumulated Other Comprehensive Loss",
+              "Retained Earnings",
+              "Total Stockholders’ Equity",
+              "Noncontrolling Interests in Subsidiaries",
+              "Total Equity"
+            ],
+            [
+              "Shares",
+              "Amount"
+            ],
+            [
+              "Balance as of December 31, 2023",
+              "$",
+              "242",
+              "3,185",
+              "$",
+              "3",
+              "$",
+              "34,892",
+              "$",
+              "( 143 )",
+              "$",
+              "27,882",
+              "$",
+              "62,634",
+              "$",
+              "733",
+              "$",
+              "63,367"
+            ],
+            [
+              "Issuance of common stock for equity incentive awards",
+              "—",
+              "9",
+              "—",
+              "447",
+              "—",
+              "—",
+              "447",
+              "—",
+              "447"
+            ],
+            [
+              "Stock-based compensation",
+              "—",
+              "—",
+              "—",
+              "1,062",
+              "—",
+              "—",
+              "1,062",
+              "—",
+              "1,062"
+            ],
+            [
+              "Distributions to noncontrolling interests",
+              "( 8 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 37 )",
+              "( 37 )"
+            ],
+            [
+              "Buy-outs of noncontrolling interests",
+              "( 166 )",
+              "—",
+              "—",
+              "42",
+              "—",
+              "—",
+              "42",
+              "—",
+              "42"
+            ],
+            [
+              "Net income",
+              "4",
+              "—",
+              "—",
+              "—",
+              "—",
+              "2,607",
+              "2,607",
+              "27",
+              "2,634"
+            ],
+            [
+              "Other comprehensive loss",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 324 )",
+              "—",
+              "( 324 )",
+              "—",
+              "( 324 )"
+            ],
+            [
+              "Balance as of June 30, 2024",
+              "$",
+              "72",
+              "3,194",
+              "$",
+              "3",
+              "$",
+              "36,443",
+              "$",
+              "( 467 )",
+              "$",
+              "30,489",
+              "$",
+              "66,468",
+              "$",
+              "723",
+              "$",
+              "67,191"
+            ]
+          ],
+          "caption": "",
+          "row_count": 10,
+          "col_count": 18
+        },
+        {
+          "rows": [
+            [
+              "Three Months Ended June 30, 2023",
+              "Redeemable Noncontrolling Interests",
+              "Common Stock",
+              "Additional Paid-In Capital",
+              "Accumulated Other Comprehensive Loss",
+              "Retained Earnings",
+              "Total Stockholders’ Equity",
+              "Noncontrolling Interests in Subsidiaries",
+              "Total Equity"
+            ],
+            [
+              "Shares",
+              "Amount"
+            ],
+            [
+              "Balance as of March 31, 2023",
+              "$",
+              "407",
+              "3,169",
+              "$",
+              "3",
+              "$",
+              "32,878",
+              "$",
+              "( 225 )",
+              "$",
+              "15,398",
+              "$",
+              "48,054",
+              "$",
+              "774",
+              "$",
+              "48,828"
+            ],
+            [
+              "Issuance of common stock for equity incentive awards",
+              "—",
+              "5",
+              "—",
+              "63",
+              "—",
+              "—",
+              "63",
+              "—",
+              "63"
+            ],
+            [
+              "Stock-based compensation",
+              "—",
+              "—",
+              "—",
+              "495",
+              "—",
+              "—",
+              "495",
+              "—",
+              "495"
+            ],
+            [
+              "Distributions to noncontrolling interests",
+              "( 9 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 28 )",
+              "( 28 )"
+            ],
+            [
+              "Buy-outs of noncontrolling interests",
+              "( 3 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "Net income",
+              "( 107 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "2,703",
+              "2,703",
+              "18",
+              "2,721"
+            ],
+            [
+              "Other comprehensive income",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 185 )",
+              "—",
+              "( 185 )",
+              "—",
+              "( 185 )"
+            ],
+            [
+              "Balance as of June 30, 2023",
+              "$",
+              "288",
+              "3,174",
+              "$",
+              "3",
+              "$",
+              "33,436",
+              "$",
+              "( 410 )",
+              "$",
+              "18,101",
+              "$",
+              "51,130",
+              "$",
+              "764",
+              "$",
+              "51,894"
+            ]
+          ],
+          "caption": "Table of Contents",
+          "row_count": 10,
+          "col_count": 18
+        },
+        {
+          "rows": [
+            [
+              "Six Months Ended June 30, 2023",
+              "Redeemable Noncontrolling Interests",
+              "Common Stock",
+              "Additional Paid-In Capital",
+              "Accumulated Other Comprehensive Loss",
+              "Retained Earnings",
+              "Total Stockholders’ Equity",
+              "Noncontrolling Interests in Subsidiaries",
+              "Total Equity"
+            ],
+            [
+              "Shares",
+              "Amount"
+            ],
+            [
+              "Balance as of December 31, 2022",
+              "$",
+              "409",
+              "3,164",
+              "$",
+              "3",
+              "$",
+              "32,177",
+              "$",
+              "( 361 )",
+              "$",
+              "12,885",
+              "$",
+              "44,704",
+              "$",
+              "785",
+              "$",
+              "45,489"
+            ],
+            [
+              "Issuance of common stock for equity incentive awards",
+              "—",
+              "10",
+              "—",
+              "294",
+              "—",
+              "—",
+              "294",
+              "—",
+              "294"
+            ],
+            [
+              "Stock-based compensation",
+              "—",
+              "—",
+              "—",
+              "960",
+              "—",
+              "—",
+              "960",
+              "—",
+              "960"
+            ],
+            [
+              "Distributions to noncontrolling interests",
+              "( 14 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 50 )",
+              "( 50 )"
+            ],
+            [
+              "Buy-outs of noncontrolling interests",
+              "( 3 )",
+              "—",
+              "—",
+              "5",
+              "—",
+              "—",
+              "5",
+              "( 12 )",
+              "( 7 )"
+            ],
+            [
+              "Net income",
+              "( 104 )",
+              "—",
+              "—",
+              "—",
+              "—",
+              "5,216",
+              "5,216",
+              "41",
+              "5,257"
+            ],
+            [
+              "Other comprehensive income",
+              "—",
+              "—",
+              "—",
+              "—",
+              "( 49 )",
+              "—",
+              "( 49 )",
+              "—",
+              "( 49 )"
+            ],
+            [
+              "Balance as of June 30, 2023",
+              "$",
+              "288",
+              "3,174",
+              "$",
+              "3",
+              "$",
+              "33,436",
+              "$",
+              "( 410 )",
+              "$",
+              "18,101",
+              "$",
+              "51,130",
+              "$",
+              "764",
+              "$",
+              "51,894"
+            ]
+          ],
+          "caption": "",
+          "row_count": 10,
+          "col_count": 18
+        }
+      ]
+    },
+    {
+      "heading": "Consolidated Statements of Cash",
+      "text": "Consolidated Statements of Cash Flows\n(in millions)\n(unaudited)\nSix Months Ended June 30,\n2024\n2023\nCash Flows from Operating Activities\nNet income\n$\n2,638\n$\n5,153\nAdjustments to reconcile net income to net cash provided by operating activities:\nDepreciation, amortization and impairment\n2,524\n2,200\nStock-based compensation\n963\n863\nInventory and purchase commitments write-downs\n146\n217\nForeign currency transaction net unrealized gain\n(\n90\n)\n(\n283\n)\nDeferred income taxes\n133\n(\n203\n)\nNon-cash interest and other operating activities\n63\n59\nChanges in operating assets and liabilities:\nAccounts receivable\n(\n285\n)\n(\n504\n)\nInventory\n(\n914\n)\n(\n2,116\n)\nOperating lease vehicles\n(\n49\n)\n(\n1,387\n)\nPrepaid expenses and other assets\n(\n1,630\n)\n(\n1,631\n)\nAccounts payable, accrued and other liabilities\n249\n2,549\nDeferred revenue\n106\n661\nNet cash provided by operating activities\n3,854\n5,578\nCash Flows from Investing Activities\nPurchases of property and equipment excluding finance leases, net of sales\n(\n5,043\n)\n(\n4,132\n)\nPurchases of solar energy systems, net of sales\n(\n6\n)\n(\n1\n)\nPurchases of investments\n(\n14,765\n)\n(\n7,090\n)\nProceeds from maturities of investments\n11,305\n5,143\nProceeds from sales of investments\n200\n138",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "Business",
+      "text": "Business combinations, net of cash acquired\n—\n(\n76\n)\nNet cash used in investing activities\n(\n8,309\n)\n(\n6,018\n)\nCash Flows from Financing Activities\nProceeds from issuances of debt\n3,895\n—\nRepayments of debt\n(\n1,222\n)\n(\n543\n)\nProceeds from exercises of stock options and other stock issuances\n448\n294\nPrincipal payments on finance leases\n(\n206\n)\n(\n222\n)\nDebt issuance costs\n(\n5\n)\n(\n13\n)\nDistributions paid to noncontrolling interests in subsidiaries\n(\n50\n)\n(\n67\n)\nPayments for buy-outs of noncontrolling interests in subsidiaries\n(\n124\n)\n(\n10\n)\nNet cash provided by (used in) financing activities\n2,736\n(\n561\n)\nEffect of exchange rate changes on cash and cash equivalents and restricted cash\n(\n116\n)\n(\n44\n)\nNet decrease in cash and cash equivalents and restricted cash\n(\n1,835\n)\n(\n1,045\n)\nCash and cash equivalents and restricted cash, beginning of period\n17,189\n16,924\nCash and cash equivalents and restricted cash, end of period\n$\n15,354\n$\n15,879\nSupplemental Non-Cash Investing and Financing Activities\nAcquisitions of property and equipment included in liabilities\n$\n2,099\n$\n1,831\nLeased assets obtained in exchange for finance lease liabilities\n$\n28\n$\n4\nLeased assets obtained in exchange for operating lease liabilities\n$\n797\n$\n1,083\nThe accompanying notes are an integral part of these consolidated financial statements.\n9\nTable of Contents\nTesla, Inc.",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "Notes to Consolidated Financial Statements",
+      "text": "Notes to Consolidated Financial Statements\n(unaudited)\nNote 1 –\nOverview & Summary of Significant Accounting Policies\nOverview\nTesla, Inc. (“Tesla”, the “Company”, “we”, “us” or “our”) was incorporated in the State of Delaware on July 1, 2003 and converted to a Texas corporation on June 13, 2024.\nUnaudited Interim Financial Statements\nThe consolidated financial statements, including the consolidated balance sheet as of June 30, 2024, the consolidated statements of operations, the consolidated statements of comprehensive income, the consolidated statements of redeemable noncontrolling interests and equity for the three and six months ended June 30, 2024 and 2023, and the consolidated statements of cash flows for the six months ended June 30, 2024 and 2023, as well as other information disclosed in the accompanying notes, are unaudited. The consolidated balance sheet as of December 31, 2023 was derived from the audited consolidated financial statements as of that date. The interim consolidated financial statements and the accompanying notes should be read in conjunction with the annual consolidated financial statements and the accompanying notes contained in our Annual Report on Form 10-K for the year ended December 31, 2023.\nThe interim consolidated financial statements and the accompanying notes have been prepared on the same basis as the annual consolidated financial statements and, in the opinion of management, reflect all adjustments, which include only normal recurring adjustments, necessary for a fair statement of the results of operations for the periods presented. The consolidated results of operations for any interim period are not necessarily indicative of the results to be expected for the full year or for any other future years or interim periods.\nReclassifications\nCertain prior period balances have been reclassified to conform to the current period presentation in the consolidated financial statements and the accompanying notes.\nRevenue Recognition\nRevenue by source\nThe following table disaggregates our revenue by major source (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nAutomotive sales\n$\n18,530\n$\n20,419\n$\n34,990\n$\n39,297\nAutomotive regulatory credits\n890\n282\n1,332\n803\nEnergy generation and storage sales\n2,866\n1,359\n4,388\n2,772\nServices and other\n2,608\n2,150\n4,896\n3,987\nTotal revenues from sales and services\n24,894\n24,210\n45,606\n46,859\nAutomotive leasing\n458\n567\n934\n1,131\nEnergy generation and storage leasing\n148\n150\n261\n266\nTotal revenues\n$\n25,500\n$\n24,927\n$\n46,801\n$\n48,256\nAutomotive Segment\nAutomotive Sales\nDeferred revenue related to the access to our Full Self Driving (Supervised) (“FSD”) Capability features and their ongoing maintenance, internet connectivity, free Supercharging programs and over-the-air software updates primarily on automotive sales amounted to $\n3.66\nbillion and $\n3.54\nbillion as of June 30, 2024 and December 31, 2023, respectively.\n10\nTable of Contents\nDeferred revenue is equivalent to the total transaction price allocated to the performance obligations that are unsatisfied, or partially unsatisfied, as of the balance sheet date. Revenue recognized from the deferred revenue balances as of December 31, 2023 and 2022 was $\n482\nmillion and $\n256\nmillion for the six months ended June 30, 2024 and 2023, respectively. Of the total deferred revenue balance as of June 30, 2024, we expect to recognize $\n940\nmillion of revenue in the next\n12\nmonths. The remaining balance will be recognized at the time of transfer of control of the product or over the performance period.\nWe have financing receivables on our consolidated balance sheets related to loans we provide for financing our automotive deliveries. As of June 30, 2024 and December 31, 2023, we have current net financing receivables of $\n244\nmillion and $\n242\nmillion, respectively, in Accounts receivable, net, and $\n919\nmillion and $\n1.04\nbillion, respectively, in Other non-current assets for the long-term portion.\nWe offer resale value guarantees to our commercial banking partners in connection with certain vehicle leasing programs. Under these programs, we originate the lease with our end customer and immediately transfer the lease and the underlying vehicle to our commercial banking partner, with the transaction being accounted for as a sale under ASC 606,\nRevenue from Contracts with Customers\n. We estimate a guarantee liability in accordance with ASC 460,\nGuarantees\nand record it within other liabilities on our consolidated balance sheet. On a quarterly basis, we assess the estimated market value of vehicles sold under this program to determine whether there have been changes to the amount of expected resale value guarantee payments. The total recorded guarantee liabilities on vehicles sold under this program were immaterial as of June 30, 2024 and December 31, 2023. Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $\n807\nmillion and $\n166\nmillion as of June 30, 2024 and December 31, 2023, respectively.\nAutomotive Regulatory Credits\nAs of June 30, 2024, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with an original expected length of more than one year was $\n4.90\nbillion. Of this amount, we expect to recognize $\n459\nmillion in the next\n12\nmonths and the rest over the remaining performance obligation period. Additionally, changes in regulations on automotive regulatory credits may significantly impact our remaining performance obligations and revenue to be recognized under these contracts.\nAutomotive Leasing Revenue\nDirect Sales-Type Leasing Program\nLease receivables relating to sales-type leases are presented on the consolidated balance sheets as follows (in millions):\nJune 30, 2024\nDecember 31, 2023\nGross lease receivables\n$\n628\n$\n780\nUnearned interest income\n(\n55\n)\n(\n78\n)\nAllowance for expected credit losses\n(\n6\n)\n(\n6\n)\nNet investment in sales-type leases\n$\n567\n$\n696\nReported as:\nPrepaid expenses and other current assets\n$\n177\n$\n189\nOther non-current assets\n390\n507\nNet investment in sales-type leases\n$\n567\n$\n696\n11\nTable of Contents\nEnergy Generation and Storage Segment\nEnergy Generation and Storage Sales\nWe record as deferred revenue any non-refundable amounts that are collected from customers related to prepayments, which is recognized as revenue ratably over the respective customer contract term. As of June 30, 2024 and December 31, 2023, deferred revenue related to such customer payments amounted to $\n1.49\nbillion and $\n1.60\nbillion, respectively, mainly due to contractual payment terms. Revenue recognized from the deferred revenue balances as of December 31, 2023 and 2022 was $\n873\nmillion and $\n329\nmillion for the six months ended June 30, 2024 and 2023, respectively. As of June 30, 2024, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with an original expected length of more than one year was $\n5.71\nbillion. Of this amount, we expect to recognize $\n2.56\nbillion in the next\n12\nmonths and the rest over the remaining performance obligation period.\nWe have financing receivables on our consolidated balance sheets related to loans we provide for financing our energy products. As of June 30, 2024 and December 31, 2023, we have current net financing receivables of $\n28\nmillion and $\n31\nmillion, respectively, in Accounts receivable, net, and $\n626\nmillion and $\n578\nmillion, respectively, in Other non-current assets for the long-term portion.\nIncome Taxes\nWe are subject to income taxes in the U.S. and in many foreign jurisdictions. Significant judgment is required in determining our provision for income taxes, our deferred tax assets and liabilities and any valuation allowance recorded against our net deferred tax assets that are not more likely than not to be realized. We monitor the realizability of our deferred tax assets taking into account all relevant factors at each reporting period. In completing our assessment of realizability of our deferred tax assets, we consider our history of income (loss) measured at pre-tax income (loss) adjusted for permanent book-tax differences on a jurisdictional basis, volatility in actual earnings, excess tax benefits related to stock-based compensation in recent prior years and impacts of the timing of reversal of existing temporary differences. We also rely on our assessment of the Company’s projected future results of business operations, including uncertainty in future operating results relative to historical results, volatility in the market price of our common stock and its performance over time, variable macroeconomic conditions impacting our ability to forecast future taxable income, and changes in business that may affect the existence and magnitude of future taxable income. Our valuation allowance assessment is based on our best estimate of future results considering all available information.\nOur provision for or benefit from income taxes for interim periods is determined using an estimate of our annual effective tax rate, adjusted for discrete items, if any, that are taken into account in the relevant period. Each quarter, we update our estimate of the annual effective tax rate, and if our estimated tax rate changes, we make a cumulative adjustment.\nNet Income per Share of Common Stock Attributable to Common Stockholders\nThe following table presents the reconciliation of net income attributable to common stockholders to net income used in computing basic and diluted net income per share of common stock (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nNet income attributable to common stockholders\n$\n1,478\n$\n2,703\n$\n2,607\n$\n5,216\nLess: Buy-out of noncontrolling interest\n—\n—\n(\n42\n)\n(\n5\n)\nNet income used in computing basic and diluted net income per share of common stock\n$\n1,478\n$\n2,703\n$\n2,649\n$\n5,221\n12\nTable of Contents\nThe following table presents the reconciliation of basic to diluted weighted average shares used in computing net income per share of common stock attributable to common stockholders (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nWeighted average shares used in computing net income per share of common stock, basic\n3,191\n3,171\n3,189\n3,168\nAdd:\nStock-based awards\n278\n294\n282\n292\nConvertible senior notes\n1\n2\n1\n2\nWarrants\n11\n11\n11\n11\nWeighted average shares used in computing net income per share of common stock, diluted\n3,481\n3,478\n3,483\n3,473\nThe following table presents the potentially dilutive shares that were excluded from the computation of diluted net income per share of common stock attributable to common stockholders, because their effect was anti-dilutive (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nStock-based awards\n25\n15\n24\n17\nRestricted Cash\nOur total cash and cash equivalents and restricted cash, as presented in the consolidated statements of cash flows, was as follows (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nJune 30,\n2023\nDecember 31,\n2022\nCash and cash equivalents\n$\n14,635\n$\n16,398\n$\n15,296\n$\n16,253\nRestricted cash included in prepaid expenses and other current assets\n374\n543\n384\n294\nRestricted cash included in other non-current assets\n345\n248\n199\n377\nTotal as presented in the consolidated statements of cash flows\n$\n15,354\n$\n17,189\n$\n15,879\n$\n16,924\nAccounts Receivable and Allowance for Doubtful Accounts\nDepending on the day of the week on which the end of a fiscal quarter falls, our accounts receivable balance may fluctuate as we are waiting for certain customer payments to clear through our banking institutions and receipts of payments from our financing partners, which can take up to approximately two weeks based on the contractual payment terms with such partners. Our accounts receivable balances associated with sales of energy storage products are dependent on billing milestones and payment terms negotiated for each contract, and our accounts receivable balances associated with our sales of regulatory credits are dependent on contractual payment terms. Additionally, government rebates can take up to a year or more to be collected depending on the customary processing timelines of the specific jurisdictions issuing them. These various factors may have a significant impact on our accounts receivable balance from period to period.\nAs of June 30, 2024 and December 31, 2023, government rebates receivable was $\n419\nmillion and $\n378\nmillion, respectively, in Accounts receivable, net for the current portion and $\n44\nmillion and $\n207\nmillion, respectively, in Other non-current assets for the long-term portion in our consolidated balance sheets.\nFinancing Receivables\nAs of June 30, 2024 and December 31, 2023, the vast majority of our financing receivables were at current status with an immaterial balance being past due. As of June 30, 2024 and December 31, 2023, the majority of our financing receivables, excluding MyPower notes receivable, were originated in 2023 and 2022.\n13\nTable of Contents\nAs of June 30, 2024 and December 31, 2023, the total outstanding balance of MyPower customer notes receivable, net of allowance for expected credit losses, was $\n256\nmillion and $\n266\nmillion, respectively, of which $\n5\nmillion was due in the next 12 months. As of June 30, 2024 and December 31, 2023, the allowance for expected credit losses was $\n36\nmillion.\nConcentration of Risk\nCredit Risk\nFinancial instruments that potentially subject us to a concentration of credit risk consist of cash, cash equivalents, investments, restricted cash, accounts receivable and other finance receivables. Our cash and investments balances are primarily on deposit at high credit quality financial institutions or invested in highly rated, investment-grade securities. These deposits are typically in excess of insured limits. As of June 30, 2024 and December 31, 2023, no entity represented 10% or more of our total receivables balance.\nSupply Risk\nWe are dependent on our suppliers, including single source suppliers, and the inability of these suppliers to deliver necessary components of our products in a timely manner at prices, quality levels and volumes acceptable to us, or our inability to efficiently manage these components from these suppliers, could have a material adverse effect on our business, prospects, financial condition and operating results.\nWarranties\nAccrued warranty activity consisted of the following (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nAccrued warranty—beginning of period\n$\n5,353\n$\n3,965\n$\n5,152\n$\n3,505\nWarranty costs incurred\n(\n340\n)\n(\n296\n)\n(\n668\n)\n(\n576\n)\nNet changes in liability for pre-existing warranties, including expirations and foreign exchange impact\n72\n188\n51\n396\nProvision for warranty\n710\n608\n1,260\n1,140\nAccrued warranty—end of period\n$\n5,795\n$\n4,465\n$\n5,795\n$\n4,465\nRecent Accounting Pronouncements\nRecently issued accounting pronouncements not yet adopted\nIn November 2023, the Financial Accounting Standards Board (“FASB”) issued Accounting Standards Update (“ASU”) No. 2023-07, Improvements to Reportable Segment Disclosures (Topic 280). This ASU updates reportable segment disclosure requirements by requiring disclosures of significant reportable segment expenses that are regularly provided to the Chief Operating Decision Maker (“CODM”) and included within each reported measure of a segment's profit or loss. This ASU also requires disclosure of the title and position of the individual identified as the CODM and an explanation of how the CODM uses the reported measures of a segment’s profit or loss in assessing segment performance and deciding how to allocate resources. The ASU is effective for annual periods beginning after December 15, 2023, and interim periods within fiscal years beginning after December 15, 2024. Adoption of the ASU should be applied retrospectively to all prior periods presented in the financial statements. Early adoption is also permitted. This ASU will likely result in us including the additional required disclosures when adopted. We are currently evaluating the provisions of this ASU and expect to adopt them for the year ending December 31, 2024.\n14\nTable of Contents\nIn December 2023, the FASB issued ASU No. 2023-08, Accounting for and Disclosure of Crypto Assets (Subtopic 350-60). This ASU requires certain crypto assets to be measured at fair value separately on the balance sheet with changes reported in the income statement each reporting period. This ASU also enhances the other intangible asset disclosure requirements by requiring the name, cost basis, fair value, and number of units for each significant crypto asset holding. The ASU is effective for annual periods beginning after December 15, 2024, including interim periods within those fiscal years. Adoption of the ASU requires a cumulative-effect adjustment to the opening balance of retained earnings as of the beginning of the annual reporting period in which an entity adopts the amendments. Early adoption is also permitted, including adoption in an interim period. However, if the ASU is early adopted in an interim period, an entity must adopt the ASU as of the beginning of the fiscal year that includes the interim period. This ASU will result in gains and losses recorded in the consolidated financial statements of operations and additional disclosures when adopted. We are currently evaluating the adoption of this ASU and it could materially affect the carrying value of our crypto assets held and the gains and losses relating thereto, depending on the fair value at adoption.\nIn December 2023, the FASB issued ASU No. 2023-09, Improvements to Income Tax Disclosures (Topic 740). The ASU requires disaggregated information about a reporting entity’s effective tax rate reconciliation as well as additional information on income taxes paid. The ASU is effective on a prospective basis for annual periods beginning after December 15, 2024. Early adoption is also permitted for annual financial statements that have not yet been issued or made available for issuance. This ASU will likely result in the required additional disclosures being included in our consolidated financial statements, once adopted.\nNote 2 –\nFair Value of Financial Instruments\nASC 820,\nFair Value Measurements\n(“ASC 820”) states that fair value is an exit price, representing the amount that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants. As such, fair value is a market-based measurement that should be determined based on assumptions that market participants would use in pricing an asset or a liability. The three-tiered fair value hierarchy, which prioritizes which inputs should be used in measuring fair value, is comprised of: (Level I) observable inputs such as quoted prices in active markets; (Level II) inputs other than quoted prices in active markets that are observable either directly or indirectly and (Level III) unobservable inputs for which there is little or no market data. The fair value hierarchy requires the use of observable market data when available in determining fair value.\nOur assets and liabilities that were measured at fair value on a recurring basis were as follows (in millions):\nJune 30, 2024\nDecember 31, 2023\nFair Value\nLevel I\nLevel II\nLevel III\nFair Value\nLevel I\nLevel II\nLevel III\nCertificates of deposit and time deposits\n$\n8,488\n$\n—\n$\n8,488\n$\n—\n$\n6,996\n$\n—\n$\n6,996\n$\n—\nCommercial paper\n4,311\n—\n4,311\n—\n470\n—\n470\n—\nU.S. government securities\n3,312\n—\n3,312\n—\n5,136\n—\n5,136\n—\nCorporate debt securities\n372\n—\n372\n—\n480\n—\n480\n—\nMoney market funds\n10\n10\n—\n—\n109\n109\n—\n—\nTotal\n$\n16,493\n$\n10\n$\n16,483\n$\n—\n$\n13,191\n$\n109\n$\n13,082\n$\n—\nAll of our money market funds were classified within Level I of the fair value hierarchy because they were valued using quoted prices in active markets. Our U.S. government securities, certificates of deposit, commercial paper, time deposits and corporate debt securities are classified within Level II of the fair value hierarchy and the market approach was used to determine fair value of these investments.\n15\nTable of Contents\nOur cash, cash equivalents and investments classified by security type as of June 30, 2024 and December 31, 2023 consisted of the following (in millions):\nJune 30, 2024\nAdjusted Cost\nGross Unrealized Gains\nGross Unrealized Losses\nFair Value\nCash and Cash Equivalents\nShort-Term Investments\nCash\n$\n14,227\n$\n—\n$\n—\n$\n14,227\n$\n14,227\n$\n—\nCertificates of deposit and time deposits\n8,488\n—\n—\n8,488\n—\n8,488\nCommercial paper\n4,311\n2\n(\n2\n)\n4,311\n—\n4,311\nU.S. government securities\n3,314\n—\n(\n2\n)\n3,312\n398\n2,914\nCorporate debt securities\n374\n—\n(\n2\n)\n372\n—\n372\nMoney market funds\n10\n—\n—\n10\n10\n—\nTotal cash, cash equivalents and short-term investments\n$\n30,724\n$\n2\n$\n(\n6\n)\n$\n30,720\n$\n14,635\n$\n16,085\nDecember 31, 2023\nAdjusted Cost\nGross Unrealized Gains\nGross Unrealized Losses\nFair Value\nCash and Cash Equivalents\nShort-Term Investments\nCash\n$\n15,903\n$\n—\n$\n—\n$\n15,903\n$\n15,903\n$\n—\nCertificates of deposit and time deposits\n6,995\n1\n—\n6,996\n—\n6,996\nU.S. government securities\n5,136\n1\n(\n1\n)\n5,136\n277\n4,859\nCorporate debt securities\n485\n1\n(\n6\n)\n480\n—\n480\nCommercial paper\n470\n—\n—\n470\n109\n361\nMoney market funds\n109\n—\n—\n109\n109\n—\nTotal cash, cash equivalents and short-term investments\n$\n29,098\n$\n3\n$\n(\n7\n)\n$\n29,094\n$\n16,398\n$\n12,696\nWe record gross realized gains, losses and credit losses as a component of Other income, net in the consolidated statements of operations. For the three and six months ended June 30, 2024 and 2023, we did not recognize any material gross realized gains, losses or credit losses. The ending allowance balances for credit losses were immaterial as of June 30, 2024 and December 31, 2023. We have determined that the gross unrealized losses on our investments as of June 30, 2024 and December 31, 2023 were temporary in nature.\nThe following table summarizes the fair value of our investments by stated contractual maturities as of June 30, 2024 (in millions):\nDue in 1 year or less\n$\n15,832\nDue in 1 year through 5 years\n234\nDue in 5 years through 10 years\n19\nTotal\n$\n16,085\nDisclosure of Fair Values\nOur financial instruments that are not re-measured at fair value include accounts receivable, financing receivables, other receivables, digital assets, accounts payable, accrued liabilities, customer deposits and debt. The carrying values of these financial instruments materially approximate their fair values, other than our\n2.00\n% Convertible Senior Notes due in\n2024\n(“2024 Notes”), which matured in the second quarter of 2024, and digital assets.\n16\nTable of Contents\nWe estimated the fair value of the 2024 Notes using commonly accepted valuation methodologies and market-based risk measurements that are indirectly observable, such as credit risk (Level II). In addition, we estimate the fair values of our digital assets based on quoted prices in active markets (Level I).\nThe following table presents the estimated fair values and the carrying values (in millions):\nJune 30, 2024\nDecember 31, 2023\nCarrying Value\nFair Value\nCarrying Value\nFair Value\n2024 Notes\n$\n—\n$\n—\n$\n37\n$\n443\nDigital assets, net\n$\n184\n$\n722\n$\n184\n$\n487\nNote 3 –\nInventory\nOur inventory consisted of the following (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nRaw materials\n$\n5,768\n$\n5,390\nWork in process\n1,977\n2,016\nFinished goods (1)\n5,254\n5,049\nService parts\n1,196\n1,171\nTotal\n$\n14,195\n$\n13,626\n(1)\nFinished goods inventory includes products-in-transit to fulfill customer orders, new vehicles, used vehicles and energy products available for sale.\nWe write-down inventory for any excess or obsolete inventory or when we believe that the net realizable value of inventory is less than the carrying value. During the three and six months ended June 30, 2024, we recorded write-downs of $\n29\nmillion and $\n68\nmillion, respectively, in Cost of revenues in the consolidated statements of operations. During the three and six months ended June 30, 2023, we recorded write-downs of $\n66\nmillion and $\n105\nmillion, respectively, in Cost of revenues in the consolidated statements of operations.\nNote 4 –\nProperty, Plant and Equipment, Net\nOur property, plant and equipment, net, consisted of the following (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nMachinery, equipment, vehicles and office furniture\n$\n17,363\n$\n16,309\nLand and buildings\n10,280\n9,498\nLeasehold improvements\n3,398\n3,136\nTooling\n3,616\n3,129\nComputer equipment, hardware and software\n2,649\n2,409\nAI infrastructure\n2,468\n1,510\nConstruction in progress\n6,776\n5,791\n46,550\n41,782\nLess: Accumulated depreciation\n(\n13,648\n)\n(\n12,057\n)\nTotal\n$\n32,902\n$\n29,725\nConstruction in progress is primarily comprised of ongoing construction and expansion of our facilities, equipment and tooling related to the manufacturing of our products as well as AI-related assets which have not yet been placed in service.\nDepreciation expense during the three and six months ended June 30, 2024 was $\n981\nmillion and $\n1.91\nbillion, respectively. Depreciation expense during the three and six months ended June 30, 2023 was $\n816\nmillion and $\n1.54\nbillion, respectively.\n17\nTable of Contents\nNote 5 –\nAccrued Liabilities and Other\nOur accrued liabilities and other current liabilities consisted of the following (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nAccrued purchases (1)\n$\n2,428\n$\n2,721\nAccrued warranty reserve, current portion\n1,713\n1,546\nPayroll and related costs\n1,487\n1,325\nTaxes payable (2)\n1,100\n1,204\nCustomer deposits\n949\n876\nOperating lease liabilities, current portion\n748\n672\nSales return reserve, current portion\n169\n219\nOther current liabilities\n1,022\n517\nTotal\n$\n9,616\n$\n9,080\n(1)\nAccrued purchases primarily reflects receipts of goods and services for which we had not yet been invoiced. As we are invoiced for these goods and services, this balance will reduce and accounts payable will increase.\n(2)\nTaxes payable primarily includes value added tax, income tax, sales tax, property tax and use tax payables.\nNote 6 –\nOther Long-Term Liabilities\nOur other long-term liabilities consisted of the following (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nOperating lease liabilities\n$\n4,022\n$\n3,671\nAccrued warranty reserve\n4,082\n3,606\nOther non-current liabilities\n898\n876\nTotal other long-term liabilities\n$\n9,002\n$\n8,153\nNote 7 –\nDebt\nThe following is a summary of our debt and finance leases as of June 30, 2024 (in millions):\nNet Carrying Value\nUnpaid\nPrincipal\nBalance\nUnused\nCommitted\nAmount (1)\nContractual\nInterest Rates\nContractual\nMaturity Date\nCurrent\nLong-Term\nRecourse debt:\nRCF Credit Agreement\n$\n—\n$\n—\n$\n—\n$\n5,000\nNot applicable\nJanuary 2028\nOther\n4\n3\n7\n4\n4.70\n-\n5.75\n%\nMarch 2025\n-\nJanuary 2031\nTotal recourse debt\n4\n3\n7\n5,004\nNon-recourse debt:\nAutomotive Asset-backed Notes\n1,987\n2,261\n4,263\n—\n1.12\n-\n6.57\n%\nDecember 2024\n-\nJune 2035\nChina Working Capital Facility\n—\n2,751\n2,751\n—\n2.27\n%\nApril 2025\n(2)\nCash Equity Debt\n29\n317\n355\n—\n5.25\n-\n5.81\n%\nJuly 2033\n-\nJanuary 2035\nSolar Asset-backed Notes\n4\n6\n11\n—\n4.80\n%\nDecember 2026\nTotal non-recourse debt\n2,020\n5,335\n7,380\n—\nTotal debt\n2,024\n5,338\n$\n7,387\n$\n5,004\nFinance leases\n240\n143\nTotal debt and finance leases\n$\n2,264\n$\n5,481\n18\nTable of Contents\nThe following is a summary of our debt and finance leases as of December 31, 2023 (in millions):\nNet Carrying Value\nUnpaid\nPrincipal\nBalance\nUnused\nCommitted\nAmount (1)\nContractual\nInterest Rates\nContractual\nMaturity Date\nCurrent\nLong-Term\nRecourse debt:\n2024 Notes\n$\n37\n$\n—\n$\n37\n$\n—\n2.00\n%\nMay 2024\nRCF Credit Agreement\n—\n—\n—\n5,000\nNot applicable\nJanuary 2028\nOther\n—\n7\n7\n28\n4.70\n-\n5.75\n%\nMarch 2025\n-\nJanuary 2031\nTotal recourse debt\n37\n7\n44\n5,028\nNon-recourse debt:\nAutomotive Asset-backed Notes\n1,906\n2,337\n4,259\n—\n0.60\n-\n6.57\n%\nJuly 2024\n-\nMay 2031\nCash Equity Debt\n28\n330\n367\n—\n5.25\n-\n5.81\n%\nJuly 2033\n-\nJanuary 2035\nSolar Asset-backed Notes\n4\n8\n13\n—\n4.80\n%\nDecember 2026\nTotal non-recourse debt\n1,938\n2,675\n4,639\n—\nTotal debt\n1,975\n2,682\n$\n4,683\n$\n5,028\nFinance leases\n398\n175\nTotal debt and finance leases\n$\n2,373\n$\n2,857\n(1)\nThere are no restrictions on draw-down or use for general corporate purposes with respect to any available committed funds under our RCF Credit Agreement, except certain specified conditions prior to draw-down. Refer to the notes to the consolidated financial statements included in our reporting on Form 10-K for the year ended December 31, 2023 for the terms of the facility.\n(2)\nThe contractual maturity date of the China Working Capital Facility is April 2025, renewable until March 2026 at our discretion. As we have the intent and ability to refinance the loan on a long-term basis, we recorded it in Debt and finance leases, net of current portion in the consolidated balance sheet.\nRecourse debt refers to debt that is recourse to our general assets. Non-recourse debt refers to debt that is recourse to only assets of our subsidiaries. The differences between the unpaid principal balances and the net carrying values are due to debt discounts or deferred issuance costs. As of June 30, 2024, we were in material compliance with all financial debt covenants.\n2024 Notes\nDuring the second quarter of 2024, the 2024 Notes reached maturity and were fully settled.\nAutomotive Asset-backed Notes\nDuring the first and second quarters of 2024, we transferred beneficial interests related to certain leased vehicles and financing receivables into special purpose entities and issued $\n1.10\nbillion in aggregate principal amount of Automotive Asset-backed Notes, with terms similar to our other previously issued Automotive Asset-backed Notes.\nChina Working Capital Facility\nIn April 2024, one of our subsidiaries entered into a loan agreement (the “China Working Capital Facility”) with lenders in China for an unsecured revolving facility of up to RMB\n20.00\nbillion to be used for certain production expenditures as well as repayment of certain finance facilities. Borrowed funds bear interest at a rate equal to the Loan Prime Rate published by the People’s Bank of China minus\n1.18\n%. The China Working Capital Facility is non-recourse to our assets.\nNote 8 –\nEquity Incentive Plans\nOther Performance-Based Grants\nFrom time to time, the Compensation Committee of our Board of Directors grants certain employees performance-based restricted stock units and stock options.\nAs of June 30, 2024, we had unrecognized stock-based compensation expense of $\n506\nmillion under these grants to purchase or receive an aggregate\n4.2\nmillion shares of our common stock. For awards probable of achievement, we estimate the unrecognized stock-based compensation expense of $\n80\nmillion will be recognized over a weighted-average period of\n4.0\nyears.\n19\nTable of Contents\nFor the three and six months ended June 30, 2024 and 2023, stock-based compensation expense related to these grants, net of forfeitures, were immaterial.\nSummary Stock-Based Compensation Information\nThe following table summarizes our stock-based compensation expense by line item in the consolidated statements of operations (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nCost of revenues\n$\n180\n$\n181\n$\n382\n$\n373\nResearch and development\n169\n168\n381\n302\nSelling, general and administrative\n88\n96\n198\n188\nRestructuring and other\n2\n—\n2\n—\nTotal\n$\n439\n$\n445\n$\n963\n$\n863\nNote 9 –\nIncome Taxes\nOur effective tax rate was\n21\n% and\n23\n% for the three and six months ended June 30, 2024, respectively, compared to\n11\n% and\n10\n% for the three and six months ended June 30, 2023, respectively. The increase in our effective tax rate is primarily due to the impact of releasing the valuation allowance on our U.S. deferred tax assets in the fourth quarter of 2023 and changes in the mix of our jurisdictional earnings.\nOur effective tax rates for the three and six months of 2024 and 2023 as compared to the U.S. federal statutory rate of 21% were primarily impacted by the mix of our jurisdictional earnings subject to different tax rates, valuation allowances on our deferred tax assets, and benefits from our U.S. tax credits and the Inflation Reduction Act of 2022 (“IRA”) manufacturing credits.\nWe are subject to tax examinations in the U.S. federal, state, and foreign jurisdictions. Given the uncertainty in timing and outcome of our tax examinations, an estimate of the range of the reasonably possible change in gross unrecognized tax benefits within twelve months cannot be made at this time.\nNote 10 –\nCommitments and Contingencies\nOperating Lease Arrangements in Buffalo, New York and Shanghai, China\nFor a description of our operating lease arrangements in Buffalo, New York, and Shanghai, China, refer to Note 15,\nCommitments and Contingencies\n, in our Annual Report on Form 10-K for the year ended December 31, 2023. As of June 30, 2024, we expect to meet the requirements under these arrangements, as may be modified from time to time, based on our current and anticipated level of operations.\n20\nTable of Contents",
+      "table_count": 1,
+      "tables": [
+        {
+          "rows": [
+            [
+              "Net Carrying Value",
+              "Unpaid Principal Balance",
+              "Unused Committed Amount (1)",
+              "Contractual Interest Rates",
+              "Contractual Maturity Date"
+            ],
+            [
+              "Current",
+              "Long-Term"
+            ],
+            [
+              "Recourse debt:"
+            ],
+            [
+              "2024 Notes",
+              "$",
+              "37",
+              "$",
+              "—",
+              "$",
+              "37",
+              "$",
+              "—",
+              "2.00",
+              "%"
+            ],
+            [
+              "RCF Credit Agreement",
+              "—",
+              "—",
+              "—",
+              "5,000",
+              "Not applicable"
+            ],
+            [
+              "Other",
+              "—",
+              "7",
+              "7",
+              "28",
+              "4.70 - 5.75 %",
+              "-"
+            ],
+            [
+              "Total recourse debt",
+              "37",
+              "7",
+              "44",
+              "5,028"
+            ],
+            [
+              "Non-recourse debt:"
+            ],
+            [
+              "Automotive Asset-backed Notes",
+              "1,906",
+              "2,337",
+              "4,259",
+              "—",
+              "0.60 - 6.57 %",
+              "-"
+            ],
+            [
+              "Cash Equity Debt",
+              "28",
+              "330",
+              "367",
+              "—",
+              "5.25 - 5.81 %",
+              "-"
+            ],
+            [
+              "Solar Asset-backed Notes",
+              "4",
+              "8",
+              "13",
+              "—",
+              "4.80",
+              "%"
+            ],
+            [
+              "Total non-recourse debt",
+              "1,938",
+              "2,675",
+              "4,639",
+              "—"
+            ],
+            [
+              "Total debt",
+              "1,975",
+              "2,682",
+              "$",
+              "4,683",
+              "$",
+              "5,028"
+            ],
+            [
+              "Finance leases",
+              "398",
+              "175"
+            ],
+            [
+              "Total debt and finance leases",
+              "$",
+              "2,373",
+              "$",
+              "2,857"
+            ]
+          ],
+          "caption": "The following is a summary of our debt and finance leases as of December 31, 2023 (in millions):",
+          "row_count": 15,
+          "col_count": 11
+        }
+      ]
+    },
+    {
+      "heading": "Legal Proceedings",
+      "text": "Legal Proceedings\nLitigation Relating to 2018 CEO Performance Award\nOn June 4, 2018, a purported Tesla stockholder filed a putative class and derivative action in the Delaware Court of Chancery against Elon Musk and the members of Tesla’s board of directors as then constituted, alleging corporate waste, unjust enrichment and that such board members breached their fiduciary duties by approving the stock-based compensation plan awarded to Elon Musk in 2018 (the “2018 CEO Performance Award”). Trial was held November 14-18, 2022. On January 30, 2024, the Court issued an opinion finding that the 2018 CEO Performance Award should be rescinded. Plaintiff’s counsel have filed a brief seeking a fee award of\n29,402,900\nTesla shares, plus expenses of $\n1,120,115.50\n. Tesla opposed the fee request on June 7, 2024, and a hearing was held on July 8, 2024. At Tesla’s 2024 Annual Meeting of Stockholders,\n72\n% of the disinterested voting shares of Tesla, excluding shares owned by Mr. Musk and Kimbal Musk, voted to ratify the 2018 CEO Performance Award. On June 28, 2024, because Tesla’s disinterested stockholders voted to ratify the 2018 CEO Performance Award, Mr. Musk and the other director defendants, joined by Tesla, filed a brief seeking to revise the Court’s January 30, 2024 opinion, and a hearing is scheduled for August 2, 2024.\nLitigation Related to Directors’ Compensation\nOn June 17, 2020, a purported Tesla stockholder filed a derivative action in the Delaware Court of Chancery, purportedly on behalf of Tesla, against certain of Tesla’s current and former directors regarding compensation awards granted to Tesla’s directors, other than Elon Musk, between 2017 and 2020. The suit asserts claims for breach of fiduciary duty and unjust enrichment and seeks declaratory and injunctive relief, unspecified damages and other relief. Defendants filed their answer on September 17, 2020.\nOn July 14, 2023, the parties filed a Stipulation and Agreement of Compromise and Settlement, which does not involve an admission of any wrongdoing by any party. If the settlement is approved by the Court, this action will be fully settled and dismissed with prejudice. Pursuant to the terms of the agreement, Tesla provided notice of the proposed settlement to stockholders of record as of July 14, 2023. The Court held a hearing regarding the settlement on October 13, 2023, after which it took the settlement and plaintiff counsels’ fee request under advisement. The settlement is not expected to have an adverse impact on our results of operations, cash flows or financial position.\nLitigation Relating to Potential Going Private Transaction\nBetween August 10, 2018 and September 6, 2018,\nnine\npurported stockholder class actions were filed against Tesla and Elon Musk in connection with Mr. Musk’s August 7, 2018 Twitter post that he was considering taking Tesla private. On January 16, 2019, Plaintiffs filed their consolidated complaint in the United States District Court for the Northern District of California and added as defendants the members of Tesla’s board of directors. The consolidated complaint asserts claims for violations of the federal securities laws and seeks unspecified damages and other relief. The parties stipulated to certification of a class of stockholders, which the court granted on November 25, 2020. Trial started on January 17, 2023, and on February 3, 2023, a jury rendered a verdict in favor of the defendants on all counts. After trial, plaintiffs filed a motion for judgment as a matter of law and a motion for new trial, which the Court denied and judgement was entered in favor of defendants on July 11, 2023. On July 14, 2023, plaintiffs filed a notice of appeal. The appeal, which is pending in the United States Court of Appeals for the Ninth Circuit, has been fully briefed by the parties.\nBetween October 17, 2018 and March 8, 2021,\nseven\nderivative lawsuits were filed in the Delaware Court of Chancery, purportedly on behalf of Tesla, against Mr. Musk and the members of Tesla’s board of directors, as constituted at relevant times, in relation to statements made and actions connected to a potential going private transaction, with certain of the lawsuits challenging additional Twitter posts by Mr. Musk, among other things.\nFive\nof those actions were consolidated, and all\nseven\nactions have been stayed pending resolution of the appeal in the above-referenced consolidated purported stockholder class action. In addition to these cases,\ntwo\nderivative lawsuits were filed on October 25, 2018 and February 11, 2019 in the U.S. District Court for the District of Delaware, purportedly on behalf of Tesla, against Mr. Musk and the members of the Tesla board of directors as then constituted. Those cases have also been consolidated and stayed pending resolution of the appeal in the above-referenced consolidated purported stockholder class action.\nOn October 21, 2022, a lawsuit was filed in the Delaware Court of Chancery by a purported shareholder of Tesla alleging, among other things, that board members breached their fiduciary duties in connection with their oversight of the Company’s 2018 settlement with the SEC, as amended. Among other things, the plaintiff seeks reforms to the Company’s corporate governance and internal procedures, unspecified damages, and attorneys’ fees. The parties reached an agreement to stay the case until September 16, 2024.\n21\nTable of Contents\nOn November 15, 2021, JPMorgan Chase Bank (“JP Morgan”) filed a lawsuit against Tesla in the Southern District of New York alleging breach of a stock warrant agreement that was entered into as part of a convertible notes offering in 2014. In 2018, JP Morgan informed Tesla that it had adjusted the strike price based upon Mr. Musk’s August 7, 2018 Twitter post that he was considering taking Tesla private. Tesla disputed JP Morgan’s adjustment as a violation of the parties’ agreement. In 2021, Tesla delivered shares to JP Morgan per the agreement, which they duly accepted. JP Morgan now alleges that it is owed approximately $\n162\nmillion as the value of additional shares that it claims should have been delivered as a result of the adjustment to the strike price in 2018. On January 24, 2022, Tesla filed multiple counterclaims as part of its answer to the underlying lawsuit, asserting among other points that JP Morgan should have terminated the stock warrant agreement in 2018 rather than make an adjustment to the strike price that it should have known would lead to a commercially unreasonable result. Tesla believes that the adjustments made by JP Morgan were neither proper nor commercially reasonable, as required under the stock warrant agreements. JP Morgan filed a motion for judgment on the pleadings, which Tesla opposed, and that motion is currently pending before the Court.\nCertain Derivative Lawsuits in Delaware\nBefore converting from a Delaware to Texas corporation on June 13, 2024, three separate derivative actions brought by purported Tesla stockholders were filed in the Delaware Court of Chancery on May 24, June 10 and June 13, 2024, purportedly on behalf of Tesla, against current and former directors regarding topics involving Elon Musk and others, X Corp. (formerly Twitter) and x.AI. These suits assert various claims, including breach of fiduciary duty and breach of contract, and seek unspecified damages and other relief.\nLitigation and Investigations Relating to Alleged Discrimination and Harassment\nOn February 9, 2022, the California Civil Rights Department (“CRD,” formerly “DFEH”) filed a civil complaint against Tesla in Alameda County, California Superior Court, alleging systemic race discrimination, hostile work environment and pay equity claims, among others. CRD’s amended complaint seeks monetary damages and injunctive relief. On September 22, 2022, Tesla filed a cross complaint against CRD, alleging that it violated the Administrative Procedures Act by failing to follow statutory pre-requisites prior to filing suit and that cross complaint was subject to a sustained demurrer, which Tesla later amended and refiled. The case is currently in discovery. Trial is scheduled for September 15, 2025.\nAdditionally, on June 1, 2022 the Equal Employment Opportunity Commission (“EEOC”) issued a cause finding against Tesla that closely parallels the CRD’s allegations. On September 28, 2023, the EEOC filed a civil complaint against Tesla in the United States District Court for the Northern District of California asserting claims for race harassment and retaliation and seeking, among other things, monetary and injunctive relief.\nOn June 16, 2022,\ntwo\nTesla stockholders filed separate derivative actions in the U.S. District Court for the Western District of Texas, purportedly on behalf of Tesla, against certain of Tesla’s current and former directors. Both suits assert claims for breach of fiduciary duty, unjust enrichment, and violation of the federal securities laws in connection with alleged race and gender discrimination and sexual harassment. Among other things, plaintiffs seek declaratory and injunctive relief, unspecified damages payable to Tesla, and attorneys’ fees. On July 22, 2022, the Court consolidated the\ntwo\ncases and on September 6, 2022, plaintiffs filed a consolidated complaint. On November 7, 2022, the defendants filed a motion to dismiss the case and on September 15, 2023, the Court dismissed the action but granted plaintiffs leave to file an amended complaint. On November 2, 2023, plaintiff filed an amended complaint purportedly on behalf of Tesla, against Elon Musk. On December 19, 2023, the defendants moved to dismiss the amended complaint, which the Court granted on April 12, 2024, with leave for plaintiffs to amend. On May 15, 2024, plaintiffs filed a second amended consolidated complaint purportedly on behalf of Tesla, against Mr. Musk. On July 1, 2024, the defendants moved to dismiss the second amended consolidated complaint.\n22\nTable of Contents\nOther Litigation Related to Our Products and Services\nWe are also subject to various lawsuits that seek monetary and other injunctive relief. These lawsuits include proposed class actions and other consumer claims that allege, among other things, purported defects and misrepresentations related to our products and services. For example, on September 14, 2022, a proposed class action was filed against Tesla, Inc. and related entities in the U.S. District Court for the Northern District of California, alleging various claims about the Company’s driver assistance technology systems under state and federal law. This case was later consolidated with several other proposed class actions, and a Consolidated Amended Complaint was filed on October 28, 2022, which seeks damages and other relief on behalf of all persons who purchased or leased from Tesla between January 1, 2016, to the present. On October 5, 2022, a proposed class action complaint was filed in the U.S. District Court for the Eastern District of New York asserting similar state and federal law claims against the same defendants. On September 30, 2023, the Court dismissed this action with leave to amend the complaint. On November 20, 2023, the plaintiff moved to amend the complaint, which Tesla opposed. On March 22, 2023, the plaintiffs in the Northern District of California consolidated action filed a motion for a preliminary injunction to order Tesla to (1) cease using the term “Full Self-Driving Capability” (FSD Capability), (2) cease the sale and activation of FSD Capability and deactivate FSD Capability on Tesla vehicles, and (3) provide certain notices to consumers about proposed court-findings about the accuracy of the use of the terms Autopilot and FSD Capability. Tesla opposed the motion. On September 30, 2023, the Court denied the request for a preliminary injunction, compelled four of five plaintiffs to arbitration, and dismissed the claims of the fifth plaintiff with leave to amend the complaint. On October 31, 2023, the remaining plaintiff in the Northern District of California action filed an amended complaint, which Tesla moved to dismiss, and on May 15, 2024, the Court granted in part and denied in part Tesla’s motion. On October 2, 2023, a similar proposed class action was filed in San Diego County Superior Court in California. Tesla subsequently removed the San Diego County case to federal court and on January 8, 2024, the federal court granted Tesla’s motion to transfer the case to the U.S. District Court for the Northern District of California. Tesla moved to compel arbitration, which the plaintiff did not oppose, and on June 27, 2024, the Court stayed the case pending arbitration.\nOn February 27, 2023, a proposed class action was filed in the U.S. District Court for the Northern District of California against Tesla, Inc., Elon Musk and certain current and former Company executives. The complaint alleges that the defendants made material misrepresentations and omissions about the Company’s Autopilot and FSD Capability technologies and seeks money damages and other relief on behalf of persons who purchased Tesla stock between February 19, 2019, and February 17, 2023. An amended complaint was filed on September 5, 2023, naming only Tesla, Inc. and Elon Musk as defendants. On November 6, 2023, Tesla moved to dismiss the amended complaint.\nOn March 14, 2023, a proposed class action was filed against Tesla, Inc. in the U.S. District Court for the Northern District of California. Several similar complaints were also filed in the same court and these cases have now all been consolidated. These complaints allege that Tesla violates federal antitrust and warranty laws through its repair, service, and maintenance practices and seeks, among other relief, damages for persons who paid Tesla for repairs services or Tesla compatible replacement parts from March 2019 to March 2023. On July 17, 2023, these plaintiffs filed a consolidated amended complaint. On September 27, 2023, the court granted Tesla’s motion to compel arbitration as to three of the plaintiffs, and on November 17, 2023, the court granted Tesla’s motion to dismiss without prejudice. The plaintiffs filed a Consolidated Second Amended Complaint on December 12, 2023, which Tesla moved to dismiss. Plaintiffs also appealed the court’s arbitration order, which was denied. On June 17, 2024, the Court granted in part and denied in part Tesla’s motion to dismiss the Consolidated Second Amended Complaint.\nThe Company intends to vigorously defend itself in these matters; however, we cannot predict the outcome or impact. We are unable to reasonably estimate the possible loss or range of loss, if any, associated with these claims, unless noted.\nCertain Investigations and Other Matters\nWe regularly receive requests for information, including subpoenas, from regulators and governmental authorities such as the National Highway Traffic Safety Administration, the National Transportation Safety Board, the Securities and Exchange Commission (“SEC”), the Department of Justice (“DOJ”), and various local, state, federal, and international agencies. The ongoing requests for information include topics such as operations, technology (e.g., vehicle functionality, Autopilot and FSD Capability), compliance, finance, data privacy, and other matters related to Tesla’s business, its personnel, and related parties. We routinely cooperate with such formal and informal requests for information, investigations, and other inquiries. To our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred. We cannot predict the outcome or impact of any ongoing matters. Should the government decide to pursue an enforcement action, there exists the possibility of a material adverse impact on our business, results of operation, prospects, cash flows, financial position or brand.\n23\nTable of Contents\nWe are also subject to various other legal proceedings, risks and claims that arise from the normal course of business activities. For example, during the second quarter of 2023, a foreign news outlet reported that it obtained certain misappropriated data including, purportedly non-public Tesla business and personal information. Tesla has made notifications to potentially affected individuals (current and former employees) and regulatory authorities and we are working with certain law enforcement and other authorities. On August 5, 2023, a putative class action was filed in the United States District Court for the Northern District of California, purportedly on behalf of all U.S. individuals impacted by the data incident, followed by several additional lawsuits, that each assert claims under various state laws and seeks monetary damages and other relief. If an unfavorable ruling or development were to occur in these or other possible legal proceedings, risks and claims, there exists the possibility of a material adverse impact on our business, results of operations, prospects, cash flows, financial position or brand.\nNote 11 –\nVariable Interest Entity Arrangements\nThe aggregate carrying values of the variable interest entities’ assets and liabilities, after elimination of any intercompany transactions and balances, in the consolidated balance sheets were as follows (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nAssets\nCurrent assets\nCash and cash equivalents\n$\n46\n$\n66\nAccounts receivable, net\n26\n13\nPrepaid expenses and other current assets\n269\n361\nTotal current assets\n341\n440\nSolar energy systems, net\n2,556\n3,278\nOther non-current assets\n193\n369\nTotal assets\n$\n3,090\n$\n4,087\nLiabilities\nCurrent liabilities\nAccrued liabilities and other\n$\n31\n$\n67\nDeferred revenue\n7\n6\nCurrent portion of debt and finance leases\n1,839\n1,564\nTotal current liabilities\n1,877\n1,637\nDeferred revenue, net of current portion\n83\n99\nDebt and finance leases, net of current portion\n1,915\n2,041\nTotal liabilities\n$\n3,875\n$\n3,777\nNote 12 –\nSegment Reporting and Information about Geographic Areas\nWe have\ntwo\noperating and reportable segments: (i) automotive and (ii) energy generation and storage.\nThe following table presents revenues and gross profit by reportable segment (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nAutomotive segment\nRevenues\n$\n22,486\n$\n23,418\n$\n42,152\n$\n45,218\nGross profit\n$\n3,838\n$\n4,255\n$\n7,131\n$\n8,598\nEnergy generation and storage segment\nRevenues\n$\n3,014\n$\n1,509\n$\n4,649\n$\n3,038\nGross profit\n$\n740\n$\n278\n$\n1,143\n$\n446\n24\nTable of Contents\nThe following table presents revenues by geographic area based on the sales location of our products (in millions):\nThree Months Ended June 30,\nSix Months Ended June 30,\n2024\n2023\n2024\n2023\nUnited States\n$\n13,256\n$\n11,332\n$\n23,018\n$\n22,579\nChina\n4,636\n5,731\n9,228\n10,622\nOther international\n7,608\n7,864\n14,555\n15,055\nTotal\n$\n25,500\n$\n24,927\n$\n46,801\n$\n48,256\nThe following table presents long-lived assets by geographic area (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nUnited States\n$\n29,652\n$\n26,629\nGermany\n4,228\n4,258\nOther international\n4,124\n4,067\nTotal\n$\n38,004\n$\n34,954\nThe following table presents inventory by reportable segment (in millions):\nJune 30,\n2024\nDecember 31,\n2023\nAutomotive\n$\n12,192\n$\n11,139\nEnergy generation and storage\n2,003\n2,487\nTotal\n$\n14,195\n$\n13,626\nNote 13 –\nRestructuring and Other\nIn the second quarter of 2024, we initiated and substantially completed certain restructuring actions to reduce costs and improve efficiency. As a result, we recognized $\n583\nmillion of employee termination expenses in Restructuring and other in our consolidated income statement. These expenses were substantially paid during the quarter with the remaining unpaid immaterial accrual recorded in Accrued liabilities and other in our consolidated balance sheet as of June 30, 2024\n.\n25\nTable of Contents",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "ITEM 2.",
+      "text": "ITEM 2. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS\nThe following discussion and analysis should be read in conjunction with the consolidated financial statements and the related notes included elsewhere in this Quarterly Report on Form 10-Q.\nOverview\nOur mission is to accelerate the world’s transition to sustainable energy. We design, develop, manufacture, lease and sell high-performance fully electric vehicles, solar energy generation systems and energy storage products. We also offer maintenance, installation, operation, charging, insurance, financial and other services related to our products. Additionally, we are increasingly focused on products and services based on AI, robotics and automation.\nIn 2024, we produced approximately 844,000 consumer vehicles and delivered approximately 831,000 consumer vehicles through the second quarter. We are focused on profitable growth, including by leveraging existing factories and production lines to introduce new and more affordable products, further improving and deploying our FSD capabilities, including through our planned robotaxi product, reducing costs, increasing vehicle production, utilized capacity and delivery capabilities, improving and developing our vehicles and battery technologies, vertically integrating and localizing our supply chain, and expanding our global infrastructure, including our service and charging infrastructure.\nIn 2024, we deployed 13.46 GWh of energy storage products through the second quarter. We are focused on ramping the production and increasing the market penetration of our energy storage products.\nDuring the three and six months ended June 30, 2024, we recognized total revenues of $25.50 billion and $46.80 billion, respectively, representing an increase of $573 million and a decrease of $1.46 billion, respectively, compared to the same periods in the prior year. During the three and six months ended June 30, 2024, our net income attributable to common stockholders was $1.48 billion and $2.61 billion, respectively, representing decreases of $1.23 billion and $2.61 billion, respectively, compared to the same periods in the prior year. We continue to ramp production and build and optimize our manufacturing capacity, expand our operations while focusing on further cost reductions and operational efficiencies to enable increased deliveries and deployments of our products, and invest in research and development to accelerate our AI, software, and fleet-based profits for further revenue growth.\nWe ended the second quarter of 2024 with $30.72 billion in cash and cash equivalents and investments, representing an increase of $1.63 billion from the end of 2023. Our cash flows provided by operating activities were $3.85 billion during the six months ended June 30, 2024, compared to $5.58 billion during the same period ended June 30, 2023, representing a decrease of $1.72 billion. Capital expenditures amounted to $5.04 billion during the six months ended June 30, 2024, compared to $4.13 billion during the same period ended June 30, 2023, representing an increase of $911 million. Overall growth has allowed our business to generally fund itself, and we will continue investing in a number of capital-intensive projects and research and development in upcoming periods.\nManagement Opportunities, Challenges and Uncertainties and 2024 Outlook\nAutomotive—Production\nThe following is a summary of the status of production of each of our announced vehicle models in production and under development, as of the date of this Quarterly Report on Form 10-Q:\nProduction Location\nVehicle Model(s)\nProduction Status\nFremont Factory\nModel S / Model X\nActive\nModel 3 / Model Y\nActive\nGigafactory Shanghai\nModel 3 / Model Y\nActive\nGigafactory Berlin-Brandenburg\nModel Y\nActive\nGigafactory Texas\nModel Y\nActive\nCybertruck\nActive\nGigafactory Nevada\nTesla Semi\nPilot production\nVarious\nNext Generation Platform\nIn development\nTBD\nRoadster\nIn development\n26\nTable of Contents\nWe are focused on growing our manufacturing capacity, which includes capacity for manufacturing new vehicle models such as our Cybertruck, Tesla Semi and future vehicles utilizing aspects of our next generation platform, and ramping the production at our Gigafactories to their installed production capacities as well as increasing production rate and efficiency at our current factories. The next phase of production growth will depend on the continued ramp at our factories and be initiated by advances in autonomy and the introduction of new products, including those built on our next generation vehicle platform, as well as our ability to add to our available sources of battery cell supply by manufacturing our own cells that we are developing to have high-volume output, lower capital and production costs and longer range. Our goals are to improve vehicle performance, decrease production costs and increase affordability and customer awareness.\nThese plans are subject to uncertainties inherent in establishing and ramping manufacturing operations, which may be exacerbated by new product and manufacturing technologies we introduce, the number of concurrent international projects, any industry-wide component constraints, labor shortages and any future impact from events outside of our control. For example, during the first quarter of 2024, we experienced a sequential decline in production volumes partially caused by the early phase of the production ramp of the updated Model 3 at our Fremont factory, and factory shutdowns at Gigafactory Berlin-Brandenburg resulting from shipping diversions caused by the Red Sea conflict and an arson attack. Moreover, we have set ambitious technological targets with our plans for battery cells as well as for iterative manufacturing and design improvements for our vehicles with each new factory.\nAutomotive—Demand, Sales, Deliveries and Infrastructure\nOur cost reduction efforts, cost innovation strategies, and additional localized procurement and manufacturing are key to our vehicles’ affordability and have allowed us to competitively price our vehicles. We will also continue to generate demand by improving our vehicles’ performance and functionality, including through product offerings and features based on artificial intelligence such as Autopilot, FSD (Supervised), and other software, and delivering new vehicles and vehicle options. In addition, we have been increasing awareness, and expanding our vehicle financing programs, including attractive leasing terms for our customers. Moreover, we expect to continue to benefit from ongoing electrification of the automotive sector and increasing environmental regulations and initiatives.\nHowever, we operate in a cyclical industry that is sensitive to political and regulatory uncertainty, including with respect to trade and the environment, all of which can be compounded by inflationary pressures, rising energy prices, interest rate fluctuations and the liquidity of enterprise customers. For example, inflationary pressures have increased across the markets in which we operate. In an effort to curb this trend, central banks in developed countries raised interest rates rapidly and substantially, impacting the affordability of vehicle lease and finance arrangements. Further, sales of vehicles in the automotive industry also tend to be cyclical in many markets, which may expose us to increased volatility as we expand and adjust our operations. Moreover, as additional competitors enter the marketplace and help bring the world closer to sustainable transportation, we will have to adjust and continue to execute well to maintain our momentum. Additionally, our suppliers’ liquidity and allocation plans may be affected by current challenges in the North American automotive industry, which could reduce our access to components or result in unfavorable changes to cost. These macroeconomic and industry trends have had, and will likely continue to have, an impact on the pricing of, and order rate for our vehicles, and in turn our operating margin. Changes in government and economic incentives or tariffs may also impact our sales, cost structure and the competitive landscape. We will continue to adjust accordingly to such developments, and we believe our ongoing cost reduction, including improved production innovation and efficiency at our newest factories and lower logistics costs, and focus on operating leverage will continue to benefit us in relation to our competitors, while our new products will help enable future growth.\nAs our production increases, we must work constantly to similarly increase vehicle delivery capability so that it does not become a bottleneck on our total deliveries. We are also committed to reducing the percentage of vehicles delivered in the third month of each quarter, which will help to reduce the cost per vehicle. As we expand our manufacturing operations globally, we will also have to continue to increase and staff our delivery, servicing and charging infrastructure accordingly, maintain our vehicle reliability and optimize our Supercharger locations to ensure cost effectiveness and customer satisfaction. In particular, as other automotive manufacturers have announced their adoption of the North American Charging Standard (“NACS”) and agreements with us to utilize our Superchargers, we must correspondingly expand our network in order to ensure adequate availability to meet customer demands. We also remain focused on continued enhancements of the capability and efficiency of our servicing operations.\n27\nTable of Contents\nEnergy Generation and Storage Demand, Production and Deployment\nThe long-term success of this business is dependent upon incremental volume growth. We continue to increase the production of our energy storage products to meet high levels of demand, including the construction of a new Megafactory in Shanghai and the ongoing ramp at our Megafactory in Lathrop, California. For Megapack, energy storage deployments can vary meaningfully quarter to quarter depending on the timing of specific project milestones and logistics. As these product lines grow, we will have to maintain adequate battery cell supply for our energy storage products. At the same time, changes in government and economic incentives or tariffs may also impact our sales, cost structure and the competitive landscape.\nCash Flow and Capital Expenditure Trends\nOur capital expenditures are typically difficult to project beyond the short-term given the number and breadth of our core projects at any given time, and may further be impacted by uncertainties in future global market conditions. We are simultaneously developing and ramping new products, building or ramping manufacturing facilities on three continents, piloting the development and manufacture of new battery cell technologies, expanding our Supercharger network and investing in autonomy and other artificial intelligence enabled training and products, and the pace of our capital spend may vary depending on overall priority among projects, the pace at which we meet milestones, production adjustments to and among our various products, increased capital efficiencies and the addition of new projects. Owing and subject to the foregoing as well as the pipeline of announced projects under development, all other continuing infrastructure growth and varying levels of inflation, we currently expect our capital expenditures to exceed $10.00 billion in 2024 and be between $8.00 to $10.00 billion in each of the following two fiscal years.\nOur business has generally been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in shorter days sales outstanding than days payable outstanding, our sales growth is also generally facilitating positive cash generation. We have and will continue to utilize such cash flows, among other things, to invest in autonomy, do more vertical integration, expand our product roadmap and provide financing options to our customers. At the same time, we are likely to see heightened levels of capital expenditures during certain periods depending on the specific pace of our capital-intensive projects and other potential variables such as rising material prices and increases in supply chain and labor expenses resulting from changes in global trade conditions and labor availability. Overall, we expect our ability to be self-funding to continue as long as macroeconomic factors support current trends in our sales.\nCritical Accounting Policies and Estimates\nFor a description of our critical accounting policies and estimates, refer to Part II, Item 7,\nCritical Accounting Policies and Estimates\nin our Annual Report on Form 10-K for the year ended December 31, 2023. There have been no material changes to our critical accounting policies and estimates since our Annual Report on Form 10-K for the year ended December 31, 2023.\nRecent Accounting Pronouncements\nSee Note 1,\nOverview & Summary of Significant Accounting Policies\n, to the consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q.\n28\nTable of Contents\nResults of Operations\nRevenues\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nAutomotive sales\n$\n18,530\n$\n20,419\n$\n(1,889)\n(9)\n%\n$\n34,990\n$\n39,297\n$\n(4,307)\n(11)\n%\nAutomotive regulatory credits\n890\n282\n608\n216\n%\n1,332\n803\n529\n66\n%\nAutomotive leasing\n458\n567\n(109)\n(19)\n%\n934\n1,131\n(197)\n(17)\n%\nTotal automotive revenues\n19,878\n21,268\n(1,390)\n(7)\n%\n37,256\n41,231\n(3,975)\n(10)\n%\nServices and other\n2,608\n2,150\n458\n21\n%\n4,896\n3,987\n909\n23\n%\nTotal automotive & services and other segment revenue\n22,486\n23,418\n(932)\n(4)\n%\n42,152\n45,218\n(3,066)\n(7)\n%\nEnergy generation and storage segment revenue\n3,014\n1,509\n1,505\n100\n%\n4,649\n3,038\n1,611\n53\n%\nTotal revenues\n$\n25,500\n$\n24,927\n$\n573\n2\n%\n$\n46,801\n$\n48,256\n$\n(1,455)\n(3)\n%\nAutomotive & Services and Other Segment\nAutomotive sales revenue decreased $1.89 billion, or 9%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023, primarily due to lower average selling price on our vehicles driven by overall price reductions and attractive financing options provided year over year. Additionally, there was a decrease of approximately 13,000 combined Model 3 and Model Y cash deliveries partially due to the early phase of the production ramp of the updated Model 3 at our Fremont factory. The decreases were partially offset by an increase of approximately 4,000 deliveries of other models, including Model S, Model X and Cybertruck, primarily due to our production ramp of Cybertruck.\nAutomotive sales revenue decreased $4.31 billion, or 11%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023, primarily due to lower average selling price on our vehicles driven by overall price reductions and attractive financing options provided year over year. Additionally, there was a decrease of approximately 40,000 combined Model 3 and Model Y cash deliveries partially due to the early phase of the production ramp of the updated Model 3 at our Fremont factory and factory shutdowns resulting from shipping diversions caused by the Red Sea conflict and an arson attack at Gigafactory Berlin-Brandenburg. The decreases were partially offset by an increase of approximately 11,000 deliveries of other models, including Model S, Model X and Cybertruck, primarily due to our production ramp of Cybertruck.\nAutomotive regulatory credits revenue increased $608 million, or 216%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Automotive regulatory credits revenue increased $529 million, or 66%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. These increases were driven by demand for credits in North America as other automobile manufacturers scale back on their battery electric vehicle plans.\nAutomotive leasing revenue decreased $109 million, or 19%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Automotive leasing revenue decreased $197 million, or 17%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The decreases were primarily due to lower direct sales-type leasing deliveries compared to the prior periods.\nServices and other revenue increased $458 million, or 21%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Services and other revenue increased $909 million, or 23%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The increases were primarily due to increases in non-warranty maintenance services and collision revenue, used vehicle revenue, insurance services revenue, paid Supercharging revenue and part sales revenue.\nEnergy Generation and Storage Segment\nEnergy generation and storage revenue increased $1.51 billion, or 100%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Energy generation and storage revenue increased $1.61 billion, or 53%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The increases were primarily due to increases in Megapack deployments compared to the prior periods.\n29\nTable of Contents\nCost of Revenues and Gross Margin\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nCost of revenues\nAutomotive sales\n$\n15,962\n$\n16,841\n$\n(879)\n(5)\n%\n$\n29,859\n$\n32,263\n$\n(2,404)\n(7)\n%\nAutomotive leasing\n245\n338\n(93)\n(28)\n%\n514\n671\n(157)\n(23)\n%\nTotal automotive cost of revenues\n16,207\n17,179\n(972)\n(6)\n%\n30,373\n32,934\n(2,561)\n(8)\n%\nServices and other\n2,441\n1,984\n457\n23\n%\n4,648\n3,686\n962\n26\n%\nTotal automotive & services and other segment cost of revenues\n18,648\n19,163\n(515)\n(3)\n%\n35,021\n36,620\n(1,599)\n(4)\n%\nEnergy generation and storage segment\n2,274\n1,231\n1,043\n85\n%\n3,506\n2,592\n914\n35\n%\nTotal cost of revenues\n$\n20,922\n$\n20,394\n$\n528\n3\n%\n$\n38,527\n$\n39,212\n$\n(685)\n(2)\n%\nGross profit total automotive\n$\n3,671\n$\n4,089\n$\n6,883\n$\n8,297\nGross margin total automotive\n18.5\n%\n19.2\n%\n18.5\n%\n20.1\n%\nGross profit total automotive & services and other segment\n$\n3,838\n$\n4,255\n$\n7,131\n$\n8,598\nGross margin total automotive & services and other segment\n17.1\n%\n18.2\n%\n16.9\n%\n19.0\n%\nGross profit energy generation and storage segment\n$\n740\n$\n278\n$\n1,143\n$\n446\nGross margin energy generation and storage segment\n24.6\n%\n18.4\n%\n24.6\n%\n14.7\n%\nTotal gross profit\n$\n4,578\n$\n4,533\n$\n8,274\n$\n9,044\nTotal gross margin\n18.0\n%\n18.2\n%\n17.7\n%\n18.7\n%\nAutomotive & Services and Other Segment\nCost of automotive sales revenue decreased $879 million, or 5%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Cost of automotive sales revenue decreased $2.40 billion, or 7%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. Cost of automotive sales revenue decreased due to a decrease in the average combined cost per unit of our vehicles primarily from lower raw material costs, freight and duties and higher IRA manufacturing credits in addition to the volume changes in deliveries year over year as discussed above. These decreases were partially offset by higher costs for Cybertruck and the updated Model 3 at our Fremont factory as a result of the temporary under-utilization of manufacturing capacity as production ramps.\nCost of automotive leasing revenue decreased $93 million, or 28%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Cost of automotive leasing revenue decreased $157 million, or 23%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The decreases were primarily due to a decrease in direct sales-type leasing cost of revenue driven by lower deliveries compared to the prior periods.\nCost of services and other revenue increased $457 million, or 23%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Cost of services and other revenue increased $962 million, or 26%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The increases were generally in line with the changes in services and other revenue as discussed above.\nGross margin for total automotive decreased from 19.2% to 18.5% in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Gross margin for total automotive decreased from 20.1% to 18.5% in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The decreases were driven by lower average selling price on our vehicles and temporary under-utilization of manufacturing capacity during production ramps, partially offset by increases in regulatory credits revenue and lower average combined cost per unit of our vehicles, as discussed above.\n30\nTable of Contents\nGross margin for total automotive & services and other segment decreased from 18.2% to 17.1% in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Gross margin for total automotive & services and other segment decreased from 19.0% to 16.9% in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023, primarily due to the automotive gross margin decreases discussed above.\nEnergy Generation and Storage Segment\nCost of energy generation and storage revenue increased $1.04 billion, or 85%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Cost of energy generation and storage revenue increased $914 million, or 35%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The increases were primarily due to increases in Megapack deployments, partially offset by increases in IRA manufacturing credits recognized as compared to the prior periods.\nGross margin for energy generation and storage increased from 18.4% to 24.6% in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Gross margin for energy generation and storage increased from 14.7% to 24.6% in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The increases were primarily due to increases in IRA manufacturing credits and a higher proportion of our storage business, which operated at a higher gross margin, within the segment as compared to the prior periods.\nResearch and Development Expense\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nResearch and development\n$\n1,074\n$\n943\n$\n131\n14\n%\n$\n2,225\n$\n1,714\n$\n511\n30\n%\nAs a percentage of revenues\n4\n%\n4\n%\n5\n%\n4\n%\nResearch and development (“R&D”) expenses increased $131 million, or 14%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. R&D expenses increased $511 million, or 30%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The overall increases were primarily driven by additional costs year over year related to AI and other programs.\nR&D expenses as a percentage of revenue stayed consistent at 4% in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. R&D expenses as a percentage of revenue increased from 4% to 5% in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023 as we continue to expand our product roadmap and technologies.\nSelling, General and Administrative Expense\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nSelling, general and administrative\n$\n1,277\n$\n1,191\n$\n86\n7\n%\n$\n2,651\n$\n2,267\n$\n384\n17\n%\nAs a percentage of revenues\n5\n%\n5\n%\n6\n%\n5\n%\nSelling, general and administrative (“SG&A”) expenses increased $86 million, or 7%, in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. This was driven by a $73 million increase in facilities related expenses and a $32 million increase in employee and labor costs, including professional services.\nSG&A expenses increased $384 million, or 17%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. This was driven by a $208 million increase in employee and labor costs, including professional services, and a $135 million increase in facilities related expenses.\n31\nTable of Contents\nRestructuring and Other\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nRestructuring and other\n$\n622\n$\n—\n$\n622\nNot meaningful\n$\n622\n$\n—\n$\n622\nNot meaningful\nIn the second quarter of 2024, we initiated and substantially completed certain restructuring actions to reduce costs and improve efficiency. As a result, we recognized $583 million of employee termination expenses in Restructuring and other in our consolidated income statement. These expenses were substantially paid during the quarter with the remaining unpaid immaterial accrual recorded in Accrued liabilities and other in our consolidated balance sheet as of June 30, 2024.\nInterest Income\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nInterest income\n$\n348\n$\n238\n$\n110\n46\n%\n$\n698\n$\n451\n$\n247\n55\n%\nInterest income increased $110 million, or 46%, in the three months ended June 30, 2024 and increased $247 million, or 55%, in the six months ended June 30, 2024 as compared to the three and six months ended June 30, 2023, respectively. The increases were primarily due to higher interest earned on our cash and cash equivalents and short-term investments compared to the prior periods due to rising interest rates and increases in our portfolio balance.\nOther Income, Net\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nOther income, net\n$\n20\n$\n328\n$\n(308)\n(94)\n%\n$\n128\n$\n280\n$\n(152)\n(54)%\nOther income, net, changed unfavorably by $308 million in the three months ended June 30, 2024 as compared to the three months ended June 30, 2023. Other income, net changed unfavorably by $152 million in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. The unfavorable changes were primarily due to fluctuations in foreign currency exchange rates on our intercompany balances. As our intercompany balances are significant in nature and we do not typically hedge foreign currency risk, we can experience significant fluctuations in foreign currency exchange rate gains and losses from period to period.\nProvision for Income Taxes\nThree Months Ended June 30,\nChange\nSix Months Ended June 30,\nChange\n(Dollars in millions)\n2024\n2023\n$\n%\n2024\n2023\n$\n%\nProvision for income taxes\n$\n393\n$\n323\n$\n70\n22%\n$\n802\n$\n584\n$\n218\n37%\nEffective tax rate\n21\n%\n11\n%\n23\n%\n10\n%\nOur provision for income taxes increased by $70 million in the three months ended June 30, 2024 and increased by $218 million in the six months ended June 30, 2024 as compared to the three and six months ended June 30, 2023, respectively. Our effective tax rate increased from 11% to 21% in the three months ended June 30, 2024 and increased from 10% to 23% in the six months ended June 30, 2024 as compared to the three and six months ended June 30, 2023, respectively. These increases are primarily due to the impact of releasing the valuation allowance on our U.S. deferred tax assets in the fourth quarter of 2023 and changes in mix of jurisdictional earnings.\nSee Note 9,\nIncome Taxes\n, to the consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q for further details.\n32\nTable of Contents\nLiquidity and Capital Resources\nWe expect to continue to generate net positive operating cash flow as we have done in the last five fiscal years. The cash we generate from our core operations enables us to fund ongoing operations and production, our research and development projects for new products and technologies including our proprietary battery cells, additional manufacturing ramps at existing manufacturing facilities, the construction of future factories, and the continued expansion of our retail and service locations, body shops, Mobile Service fleet, Supercharger, including to support NACS, energy product installation capabilities and autonomy and other artificial intelligence enabled products.\nIn addition, because a large portion of our future expenditures will be to fund our growth, we expect that if needed we will be able to adjust our capital and operating expenditures by operating segment. For example, if our near-term manufacturing operations decrease in scale or ramp more slowly than expected, including due to global economic or business conditions, we may choose to correspondingly slow the pace of our capital expenditures. Finally, we continually evaluate our cash needs and may decide it is best to raise additional capital or seek alternative financing sources to fund the rapid growth of our business, including through drawdowns on existing or new debt facilities or financing funds. Conversely, we may also from time to time determine that it is in our best interests to voluntarily repay certain indebtedness early.\nAccordingly, we believe that our current sources of funds will provide us with adequate liquidity during the 12-month period following June 30, 2024, as well as in the long-term.\nSee the sections below for more details regarding the material requirements for cash in our business and our sources of liquidity to meet such needs.\nMaterial Cash Requirements\nFrom time to time in the ordinary course of business, we enter into agreements with vendors for the purchase of components and raw materials to be used in the manufacture of our products. However, due to contractual terms, variability in the precise growth curves of our development and production ramps, and opportunities to renegotiate pricing, we generally do not have binding and enforceable purchase orders under such contracts beyond the short-term, and the timing and magnitude of purchase orders beyond such period is difficult to accurately project.\nAs discussed in and subject to the considerations referenced in Part I, Item 2,\nManagement's Discussion and Analysis of Financial Condition and Results of Operations—Management Opportunities, Challenges and Uncertainties and 2024 Outlook—Cash Flow and Capital Expenditure Trends\nin this Quarterly Report on Form 10-Q, we currently expect our capital expenditures to support our projects globally to exceed $10.00 billion in 2024 and be between $8.00 to $10.00 billion in each of the following two fiscal years. We also have certain obligations in connection with our operations at Gigafactory New York and Gigafactory Shanghai, as outlined in Part II, Item 7,\nManagement's Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Material Cash Requirements\nin our Annual Report on Form 10-K for the year ended December 31, 2023.\nAs of June 30, 2024, we and our subsidiaries had outstanding $7.39 billion in aggregate principal amount of indebtedness, of which $2.03 billion is current. For details regarding our indebtedness, refer to Note 7,\nDebt,\nto the consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q.\nSources and Conditions of Liquidity\nOur sources to fund our material cash requirements are predominantly from our deliveries and servicing of new and used vehicles, sales and installations of our energy storage products, interest income, and proceeds from debt facilities and equity offerings, when applicable.\nAs of June 30, 2024, we had $14.64 billion and $16.09 billion of cash and cash equivalents and short-term investments, respectively. Balances held in foreign currencies had a U.S. dollar equivalent of $4.09 billion and consisted primarily of Chinese yuan and euros. We had $5.00 billion of unused committed credit amounts as of June 30, 2024. For details regarding our indebtedness, refer to Note 7,\nDebt\n, to the consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q.\nWe continue adapting our strategy to meet our liquidity and risk objectives, such as investing in U.S. government securities and other investments, invest in autonomy, do more vertical integration, expand our product roadmap and provide financing options to our customers.\n33\nTable of Contents\nSummary of Cash Flows\nSix Months Ended June 30,\n(Dollars in millions)\n2024\n2023\nNet cash provided by operating activities\n$\n3,854\n$\n5,578\nNet cash used in investing activities\n$\n(8,309)\n$\n(6,018)\nNet cash provided by (used in) financing activities\n$\n2,736\n$\n(561)\nCash Flows from Operating Activities\nNet cash provided by operating activities decreased by $1.72 billion to $3.85 billion during the six months ended June 30, 2024 from $5.58 billion during the six months ended June 30, 2023. This decrease was primarily due to the decrease in net income excluding non-cash expenses, gains and losses of $1.63 billion, and unfavorable changes in net operating assets and liabilities of $95 million.\nCash Flows from Investing Activities\nCash flows from investing activities and their variability across each period related primarily to capital expenditures, which were $5.04 billion for the six months ended June 30, 2024 and $4.13 billion for the six months ended June 30, 2023, mainly for global factory expansion, machinery and equipment and AI-related capital expenditures as we expand and enhance our product roadmap. We also purchased $3.26 billion and $1.81 billion of short-term investments, net of proceeds from maturities and sales, for the six months ended June 30, 2024 and 2023, respectively.\nCash Flows from Financing Activities\nNet cash flows from financing activities changed by $3.30 billion to $2.74 billion net cash provided by financing activities during the six months ended June 30, 2024 from $561 million net cash used in financing activities during the six months ended June 30, 2023. The change was primarily due to a $3.90 billion increase in proceeds from issuances of debt, partially offset by a $679 million increase in repayments of debt. See Note 7,\nDebt\n, to the consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q for further details regarding our debt obligations.\n34\nTable of Contents",
+      "table_count": 1,
+      "tables": [
+        {
+          "rows": [
+            [
+              "Production Location",
+              "Vehicle Model(s)",
+              "Production Status"
+            ],
+            [
+              "Fremont Factory",
+              "Model S / Model X",
+              "Active"
+            ],
+            [
+              "Model 3 / Model Y",
+              "Active"
+            ],
+            [
+              "Gigafactory Shanghai",
+              "Model 3 / Model Y",
+              "Active"
+            ],
+            [
+              "Gigafactory Berlin-Brandenburg",
+              "Model Y",
+              "Active"
+            ],
+            [
+              "Gigafactory Texas",
+              "Model Y",
+              "Active"
+            ],
+            [
+              "Cybertruck",
+              "Active"
+            ],
+            [
+              "Gigafactory Nevada",
+              "Tesla Semi",
+              "Pilot production"
+            ],
+            [
+              "Various",
+              "Next Generation Platform",
+              "In development"
+            ],
+            [
+              "TBD",
+              "Roadster",
+              "In development"
+            ]
+          ],
+          "caption": "The following is a summary of the status of production of each of our announced vehicle models in production and under development, as of the date of this Quarterly Report on Form 10-Q:",
+          "row_count": 10,
+          "col_count": 3
+        }
+      ]
+    },
+    {
+      "heading": "ITEM 3.",
+      "text": "ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\nForeign Currency Risk\nWe transact business globally in multiple currencies and hence have foreign currency risks related to our revenue, costs of revenue and operating expenses denominated in currencies other than the U.S. dollar (primarily the Chinese yuan and euro in relation to our current year operations). In general, we are a net receiver of currencies other than the U.S. dollar for our foreign subsidiaries. Accordingly, changes in exchange rates affect our operating results as expressed in U.S. dollars as we do not typically hedge foreign currency risk.\nWe have also experienced, and will continue to experience, fluctuations in our net income as a result of gains (losses) on the settlement and the re-measurement of monetary assets and liabilities denominated in currencies that are not the local currency (primarily consisting of our intercompany and cash and cash equivalents balances).\nWe considered the historical trends in foreign currency exchange rates and determined that it is reasonably possible that adverse changes in foreign currency exchange rates of 10% for all currencies could be experienced in the near-term. These changes were applied to our total monetary assets and liabilities denominated in currencies other than our local currencies at the balance sheet date to compute the impact these changes would have had on our net income before income taxes. These changes would have resulted in a gain or loss of $756 million at June 30, 2024 and $1.01 billion at December 31, 2023, assuming no foreign currency hedging.",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "ITEM 4.",
+      "text": "ITEM 4. CONTROLS AND PROCEDURES\nEvaluation of Disclosure Controls and Procedures\nOur management, with the participation of our Chief Executive Officer and our Chief Financial Officer, evaluated the effectiveness of our disclosure controls and procedures pursuant to Rule 13a-15 under the Securities Exchange Act of 1934, as amended (the “Exchange Act”). In designing and evaluating the disclosure controls and procedures, our management recognizes that any controls and procedures, no matter how well designed and operated, can provide only reasonable assurance of achieving the desired control objectives. In addition, the design of disclosure controls and procedures must reflect the fact that there are resource constraints and that our management is required to apply its judgment in evaluating the benefits of possible controls and procedures relative to their costs.\nBased on this evaluation, our Chief Executive Officer and our Chief Financial Officer concluded that, as of June 30, 2024, our disclosure controls and procedures were designed at a reasonable assurance level and were effective to provide reasonable assurance that the information we are required to disclose in reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in the SEC rules and forms, and that such information is accumulated and communicated to our management, including our Chief Executive Officer and our Chief Financial Officer, as appropriate, to allow timely decisions regarding required disclosures.\nChanges in Internal Control over Financial Reporting\nThere was no change in our internal control over financial reporting that occurred during the quarter ended June 30, 2024, which has materially affected, or is reasonably likely to materially affect, our internal control over financial reporting.\n35\nTable of Contents",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "ITEM 1.",
+      "text": "ITEM 1. LEGAL PROCEEDINGS\nFor a description of our material pending legal proceedings, please see Note 10,\nCommitments and Contingencies\n, to the consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q.",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "ITEM 1A.",
+      "text": "ITEM 1A. RISK FACTORS\nOur operations and financial results are subject to various risks and uncertainties, including the factors discussed in Part I, Item 1A,",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "Risk Factors",
+      "text": "Risk Factors\nin our Annual Report on Form 10-K for the year ended December 31, 2023, which could adversely affect our business, financial conditions and future results.",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "ITEM 5.",
+      "text": "ITEM 5. OTHER INFORMATION\nNone of the Company’s directors or officers\nadopted\n, modified or\nterminated\na Rule 10b5-1 trading arrangement or a non-Rule 10b5-1 trading arrangement during the Company’s fiscal quarter ended June 30, 2024, as such terms are defined under Item 408(a) of Regulation S-K, except as follows:\nOn\nMay 1, 2024\n,\nVaibhav Taneja\n,\nChief Financial Officer\n,\nadopted\na Rule 10b5-1 trading arrangement for the potential sale of up to\n84,000\nshares of our common stock, subject to certain conditions. The arrangement's expiration date is July 31, 2025.\nOn\nMay 2, 2024\n,\nKathleen Wilson-Thompson\n, one of our\ndirector\ns,\nterminated\na Rule 10b5-1 trading arrangement that was originally adopted on February 5, 2024. The arrangement was terminated during the Company’s unrestricted trading window and at a time when Ms. Wilson-Thompson was not in possession of material, non-public information about the Company. No transactions were completed under the arrangement.\n36\nTable of Contents",
+      "table_count": 0,
+      "tables": []
+    },
+    {
+      "heading": "ITEM 6.",
+      "text": "ITEM 6. EXHIBITS\nSee Index to Exhibits at the end of this Quarterly Report on Form 10-Q for the information required by this Item.\nINDEX TO EXHIBITS\nExhibit\nNumber\nIncorporated by Reference\nFiled\nHerewith\nExhibit Description\nForm\nFile No.\nExhibit\nFiling Date\n3.1\nCertificate of Formation of the Registrant\n—\n—\n—\n—\nX\n3.2\nBylaws of the Registrant\n—\n—\n—\n—\nX\n31.1\nRule 13a-14(a) / 15(d)-14(a) Certification of Principal Executive Officer\n—\n—\n—\n—\nX\n31.2\nRule 13a-14(a) / 15(d)-14(a) Certification of Principal Financial Officer\n—\n—\n—\n—\nX\n32.1*\nSection 1350 Certifications\n—\n—\n—\n—\n101.INS\nInline XBRL Instance Document\n—\n—\n—\n—\nX\n101.SCH\nInline XBRL Taxonomy Extension Schema Document\n—\n—\n—\n—\nX\n101.CAL\nInline XBRL Taxonomy Extension Calculation Linkbase Document.\n—\n—\n—\n—\nX\n101.DEF\nInline XBRL Taxonomy Extension Definition Linkbase Document\n—\n—\n—\n—\nX\n101.LAB\nInline XBRL Taxonomy Extension Label Linkbase Document\n—\n—\n—\n—\nX\n101.PRE\nInline XBRL Taxonomy Extension Presentation Linkbase Document\n—\n—\n—\n—\nX\n104\nCover Page Interactive Data File (formatted as inline XBRL with applicable taxonomy extension information contained in Exhibits 101)\n*    Furnished herewith\n† Portions of this exhibit have been redacted in compliance with Regulation S-K Item 601(b)(10)(iv)\n37\nTable of Contents",
+      "table_count": 2,
+      "tables": [
+        {
+          "rows": [
+            [
+              "Page"
+            ],
+            [
+              "PART I. FINANCIAL INFORMATION"
+            ],
+            [
+              "Item 1.",
+              "Financial Statements",
+              "4"
+            ],
+            [
+              "Consolidated Balance Sheets",
+              "4"
+            ],
+            [
+              "Consolidated Statements of Operations",
+              "5"
+            ],
+            [
+              "Consolidated Statements of Comprehensive Income",
+              "6"
+            ],
+            [
+              "Consolidated Statements of Redeemable Noncontrolling Interests and Equity",
+              "7"
+            ],
+            [
+              "Consolidated Statements of Cash Flows",
+              "9"
+            ],
+            [
+              "Notes to Consolidated Financial Statements",
+              "10"
+            ],
+            [
+              "Item 2.",
+              "Management's Discussion and Analysis of Financial Condition and Results of Operations",
+              "26"
+            ],
+            [
+              "Item 3.",
+              "Quantitative and Qualitative Disclosures about Market Risk",
+              "35"
+            ],
+            [
+              "Item 4.",
+              "Controls and Procedures",
+              "35"
+            ],
+            [
+              "PART II. OTHER INFORMATION"
+            ],
+            [
+              "Item 1.",
+              "Legal Proceedings",
+              "36"
+            ],
+            [
+              "Item 1A.",
+              "Risk Factors",
+              "36"
+            ],
+            [
+              "Item 2.",
+              "Unregistered Sales of Equity Securities and Use of Proceeds",
+              "36"
+            ],
+            [
+              "Item 3.",
+              "Defaults Upon Senior Securities",
+              "36"
+            ],
+            [
+              "Item 4.",
+              "Mine Safety Disclosures",
+              "36"
+            ],
+            [
+              "Item 5.",
+              "Other Information",
+              "36"
+            ],
+            [
+              "Item 6.",
+              "Exhibits",
+              "37"
+            ],
+            [
+              "Signatures",
+              "38"
+            ]
+          ],
+          "caption": "FORM 10-Q FOR THE QUARTER ENDED JUNE 30, 2024",
+          "row_count": 21,
+          "col_count": 3
+        },
+        {
+          "rows": [
+            [
+              "Exhibit Number",
+              "Incorporated by Reference",
+              "Filed Herewith"
+            ],
+            [
+              "Exhibit Description",
+              "Form",
+              "File No.",
+              "Exhibit",
+              "Filing Date"
+            ],
+            [
+              "3.1",
+              "Certificate of Formation of the Registrant",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "3.2",
+              "Bylaws of the Registrant",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "31.1",
+              "Rule 13a-14(a) / 15(d)-14(a) Certification of Principal Executive Officer",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "31.2",
+              "Rule 13a-14(a) / 15(d)-14(a) Certification of Principal Financial Officer",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "32.1*",
+              "Section 1350 Certifications",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "101.INS",
+              "Inline XBRL Instance Document",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "101.SCH",
+              "Inline XBRL Taxonomy Extension Schema Document",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "101.CAL",
+              "Inline XBRL Taxonomy Extension Calculation Linkbase Document.",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "101.DEF",
+              "Inline XBRL Taxonomy Extension Definition Linkbase Document",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "101.LAB",
+              "Inline XBRL Taxonomy Extension Label Linkbase Document",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "101.PRE",
+              "Inline XBRL Taxonomy Extension Presentation Linkbase Document",
+              "—",
+              "—",
+              "—",
+              "—",
+              "X"
+            ],
+            [
+              "104",
+              "Cover Page Interactive Data File (formatted as inline XBRL with applicable taxonomy extension information contained in Exhibits 101)"
+            ]
+          ],
+          "caption": "INDEX TO EXHIBITS",
+          "row_count": 14,
+          "col_count": 7
+        }
+      ]
+    },
+    {
+      "heading": "SIGNATURES",
+      "text": "SIGNATURES\nPursuant to the requirements of Section 13 or 15(d) the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\nTesla, Inc.\nDate: July 23, 2024\n/s/ Vaibhav Taneja\nVaibhav Taneja\nChief Financial Officer\n(Principal Financial Officer and\nDuly Authorized Officer)\n38",
+      "table_count": 0,
+      "tables": []
+    }
+  ],
+  "total_sections": 16,
+  "total_tables": 27
+}
